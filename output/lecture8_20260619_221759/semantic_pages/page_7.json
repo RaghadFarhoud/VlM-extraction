@@ -1,0 +1,89 @@
+{
+  "title": "Applications of Fuzzy Logic",
+  "topic": "Applications of Fuzzy Logic in Technology",
+  "page_type": "mixed",
+  "summary": "The slide discusses practical applications of fuzzy logic in various technological fields, including smart appliances, automotive systems, and control systems. It highlights how fuzzy logic is used to improve functionality and decision-making in everyday devices and systems.",
+  "key_concepts": [
+    "Fuzzy Logic",
+    "Smart Appliances",
+    "Automotive Systems",
+    "Control Systems",
+    "Robotics",
+    "Decision-Making Tools"
+  ],
+  "definitions": [
+    {
+      "term": "Fuzzy Logic",
+      "definition": "A form of many-valued logic in which the truth values of variables may be any real number between 0 and 1. It is used to handle the concept of partial truth, where the truth value may range between completely true and completely false."
+    },
+    {
+      "term": "Smart Appliances",
+      "definition": "Household devices that incorporate advanced technologies, such as fuzzy logic, to optimize performance and user convenience."
+    },
+    {
+      "term": "ABS Braking",
+      "definition": "Anti-lock Braking System, which uses fuzzy logic to prevent wheel lock-up during braking, improving vehicle control and safety."
+    }
+  ],
+  "formulas": [],
+  "diagrams": [
+    {
+      "type": "illustration",
+      "description": "An image of a car with a close button indicating ABS braking system functionality."
+    },
+    {
+      "type": "product_image",
+      "description": "A rice cooker with fuzzy logic controls, showing different cooking options."
+    }
+  ],
+  "exam_points": [
+    "Understanding how fuzzy logic is applied in smart appliances like washing machines and air conditioners.",
+    "Recognizing the role of fuzzy logic in automotive systems, particularly in ABS braking.",
+    "Identifying the use of fuzzy logic in control systems, robotics, and decision-making tools."
+  ],
+  "flashcards": [
+    {
+      "front": "What is fuzzy logic?",
+      "back": "A logic system where truth values range between 0 and 1, allowing for partial truth."
+    },
+    {
+      "front": "Give an example of a smart appliance using fuzzy logic.",
+      "back": "Washing machines and air conditioners."
+    },
+    {
+      "front": "What is ABS braking?",
+      "back": "Anti-lock Braking System that uses fuzzy logic to prevent wheel lock-up during braking."
+    }
+  ],
+  "mcq_candidates": [
+    {
+      "question": "Which of the following is an application of fuzzy logic?",
+      "answer": "Smart appliances, automotive systems, and control systems."
+    },
+    {
+      "question": "What technology is used in the rice cooker shown in the image?",
+      "answer": "Fuzzy logic microcomputer."
+    },
+    {
+      "question": "Which system in cars uses fuzzy logic to improve safety?",
+      "answer": "ABS braking system."
+    }
+  ],
+  "keywords": [
+    "Fuzzy Logic",
+    "Smart Appliances",
+    "Washing Machines",
+    "Air Conditioners",
+    "Automotive Systems",
+    "ABS Braking",
+    "Control Systems",
+    "Robotics",
+    "Decision-Making Tools",
+    "Rice Cooker",
+    "Microcomputer"
+  ],
+  "raw_text": "Applications of Fuzzy Logic\n\n- Smart appliances (e.g., washing machines, air conditioners).\n- Automotive systems (e.g., ABS braking).\n- Control systems, robotics, decision-making tools.",
+  "embedding_text": "This slide illustrates the practical applications of fuzzy logic in modern technology. It highlights the use of fuzzy logic in smart appliances such as washing machines and air conditioners, automotive systems like ABS braking, and broader control systems, robotics, and decision-making tools. The slide includes visual examples of a car with ABS braking and a rice cooker with fuzzy logic controls, demonstrating how fuzzy logic enhances functionality and user experience in everyday devices.",
+  "page": 7,
+  "image": "output\\lecture8_20260619_221759\\pages\\page_7.png"
+}

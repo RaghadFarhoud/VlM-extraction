@@ -1,0 +1,713 @@
+{
+  "document_name": "lecture8",
+  "total_chunks": 76,
+  "chunks": [
+    {
+      "chunk_id": "8f0a2305",
+      "chunk_type": "summary",
+      "page": 1,
+      "title": "Introduction to Fuzzy Logic",
+      "content": "The slide appears to serve as a title slide for an introductory lecture on Fuzzy Logic, a form of many-valued logic where the truth values range between completely true and completely false, unlike classical binary logic.",
+      "keywords": [
+        "Fuzzy Logic",
+        "Introduction",
+        "Logic",
+        "Many-valued",
+        "Truth values",
+        "Binary logic"
+      ],
+      "raw_text": "Introduction to Fuzzy Logic",
+      "embedding_text": "The slide appears to serve as a title slide for an introductory lecture on Fuzzy Logic, a form of many-valued logic where the truth values range between completely true and completely false, unlike classical binary logic."
+    },
+    {
+      "chunk_id": "1c3ec6d8",
+      "chunk_type": "summary",
+      "page": 2,
+      "title": "What is Fuzzy Logic?",
+      "content": "The slide introduces the concept of fuzzy logic, explaining that it is a form of logic that handles approximate reasoning rather than fixed and exact values. It contrasts fuzzy logic with classical binary logic, highlighting that fuzzy logic allows for intermediate values between true and false. The slide also mentions the practical applications of fuzzy logic in systems that do not rely on precise binary logic, such as control systems and decision-making processes.",
+      "keywords": [
+        "Fuzzy Logic",
+        "Approximate Reasoning",
+        "Intermediate Values",
+        "Classical Binary Logic",
+        "True/False",
+        "Control Systems",
+        "Decision-Making"
+      ],
+      "raw_text": "What is Fuzzy Logic?\n\n- A form of logic that deals with reasoning that is approximate rather than fixed and exact.\n- Unlike classical binary logic (true/false), fuzzy logic allows intermediate values.\n\n- نوع من المنطق يتعامل مع الاستدلال التقريبي بدلاً من الاستدلال الثابت والدقيق.\n- على عكس المنطق الثنائي التقليدي (صواب/خطأ)، يسمح المنطق الضبابي بقيم وسيطة.",
+      "embedding_text": "The slide introduces the concept of fuzzy logic, explaining that it is a form of logic that handles approximate reasoning rather than fixed and exact values. It contrasts fuzzy logic with classical binary logic, highlighting that fuzzy logic allows for intermediate values between true and false. The slide also mentions the practical applications of fuzzy logic in systems that do not rely on precise binary logic, such as control systems and decision-making processes."
+    },
+    {
+      "chunk_id": "2bbc3ea9",
+      "chunk_type": "definition",
+      "page": 2,
+      "concept": "Fuzzy Logic",
+      "content": "A form of logic that deals with reasoning that is approximate rather than fixed and exact.",
+      "embedding_text": "Fuzzy Logic: A form of logic that deals with reasoning that is approximate rather than fixed and exact."
+    },
+    {
+      "chunk_id": "8304a6b1",
+      "chunk_type": "definition",
+      "page": 2,
+      "concept": "Classical Binary Logic",
+      "content": "A logic system that only allows true or false values.",
+      "embedding_text": "Classical Binary Logic: A logic system that only allows true or false values."
+    },
+    {
+      "chunk_id": "93705b0c",
+      "chunk_type": "exam_point",
+      "page": 2,
+      "content": "Understanding the difference between fuzzy logic and classical binary logic",
+      "embedding_text": "Understanding the difference between fuzzy logic and classical binary logic"
+    },
+    {
+      "chunk_id": "1ee7bace",
+      "chunk_type": "exam_point",
+      "page": 2,
+      "content": "Recognizing the role of fuzzy logic in handling approximate reasoning",
+      "embedding_text": "Recognizing the role of fuzzy logic in handling approximate reasoning"
+    },
+    {
+      "chunk_id": "b08c1e37",
+      "chunk_type": "exam_point",
+      "page": 2,
+      "content": "Identifying practical applications of fuzzy logic",
+      "embedding_text": "Identifying practical applications of fuzzy logic"
+    },
+    {
+      "chunk_id": "e316aa23",
+      "chunk_type": "summary",
+      "page": 3,
+      "title": "Why Do We Need Fuzzy Logic?",
+      "content": "The slide explains the necessity of fuzzy logic in handling real-world problems that involve uncertainty and imprecision. It contrasts traditional Boolean logic with fuzzy logic, illustrating how fuzzy logic can manage vague or imprecise information with degrees of truth, unlike the binary yes/no approach of Boolean logic.",
+      "keywords": [
+        "Fuzzy Logic",
+        "Boolean Logic",
+        "Uncertainty",
+        "Imprecision",
+        "Human-like Reasoning",
+        "Vague Information",
+        "Degrees of Truth",
+        "Real-world Problems"
+      ],
+      "raw_text": "-Real-world problems often involve uncertainty and imprecision. (عدم اليقين و عدم الدقة)\n-Fuzzy logic models human-like reasoning and handles vague or imprecise information (معلومات غامضة أو غير دقيقة)\n\nWhy Do We Need Fuzzy Logic?\n\nIs it hot water?\n\nBoolean Logic\n-Yes/1\n-No/0\n\nFuzzy Logic\n-Very much/0.9\n-Little/0.25\n-Very less/0.1",
+      "embedding_text": "The slide explains the necessity of fuzzy logic in handling real-world problems that involve uncertainty and imprecision. It contrasts traditional Boolean logic with fuzzy logic, illustrating how fuzzy logic can manage vague or imprecise information with degrees of truth, unlike the binary yes/no approach of Boolean logic."
+    },
+    {
+      "chunk_id": "3d149282",
+      "chunk_type": "definition",
+      "page": 3,
+      "concept": "Fuzzy Logic",
+      "content": "A form of many-valued logic in which the truth values of variables may be any real number between 0 and 1. It models human-like reasoning and handles vague or imprecise information.",
+      "embedding_text": "Fuzzy Logic: A form of many-valued logic in which the truth values of variables may be any real number between 0 and 1. It models human-like reasoning and handles vague or imprecise information."
+    },
+    {
+      "chunk_id": "58276e57",
+      "chunk_type": "definition",
+      "page": 3,
+      "concept": "Boolean Logic",
+      "content": "A system of logical thought based on binary values (true/false, yes/no, 1/0).",
+      "embedding_text": "Boolean Logic: A system of logical thought based on binary values (true/false, yes/no, 1/0)."
+    },
+    {
+      "chunk_id": "22b744b3",
+      "chunk_type": "definition",
+      "page": 3,
+      "concept": "Uncertainty and Imprecision",
+      "content": "Real-world problems often involve situations where information is not clear-cut or exact.",
+      "embedding_text": "Uncertainty and Imprecision: Real-world problems often involve situations where information is not clear-cut or exact."
+    },
+    {
+      "chunk_id": "2fbd94dd",
+      "chunk_type": "diagram",
+      "page": 3,
+      "diagram_type": "Comparison Diagram",
+      "content": "The diagram compares Boolean Logic, which provides binary answers (Yes/No), with Fuzzy Logic, which provides degrees of truth (e.g., Very much/0.9, Little/0.25, Very less/0.1) for the question 'Is it hot water?'",
+      "embedding_text": "The diagram compares Boolean Logic, which provides binary answers (Yes/No), with Fuzzy Logic, which provides degrees of truth (e.g., Very much/0.9, Little/0.25, Very less/0.1) for the question 'Is it hot water?'"
+    },
+    {
+      "chunk_id": "c115b5f6",
+      "chunk_type": "exam_point",
+      "page": 3,
+      "content": "Understand why fuzzy logic is necessary for handling uncertainty and imprecision in real-world problems.",
+      "embedding_text": "Understand why fuzzy logic is necessary for handling uncertainty and imprecision in real-world problems."
+    },
+    {
+      "chunk_id": "ebf51316",
+      "chunk_type": "exam_point",
+      "page": 3,
+      "content": "Differentiate between Boolean Logic and Fuzzy Logic.",
+      "embedding_text": "Differentiate between Boolean Logic and Fuzzy Logic."
+    },
+    {
+      "chunk_id": "ff614dd3",
+      "chunk_type": "exam_point",
+      "page": 3,
+      "content": "Explain how fuzzy logic models human-like reasoning with degrees of truth.",
+      "embedding_text": "Explain how fuzzy logic models human-like reasoning with degrees of truth."
+    },
+    {
+      "chunk_id": "21aa3bb4",
+      "chunk_type": "summary",
+      "page": 4,
+      "title": "Fuzzy Logic vs. Crisp Logic",
+      "content": "The slide compares Crisp Logic, which uses binary decisions (0 or 1), with Fuzzy Logic, which incorporates degrees of truth (e.g., 0.7, 0.3). It highlights that Fuzzy Logic allows for more flexibility and smoother transitions between values, illustrated with graphical representations.",
+      "keywords": [
+        "Fuzzy Logic",
+        "Crisp Logic",
+        "Binary Decisions",
+        "Degree of Truth",
+        "Flexibility",
+        "Smooth Transitions",
+        "Boolean Logic"
+      ],
+      "raw_text": "Fuzzy Logic vs. Crisp Logic\n\n- Crisp Logic: Binary decisions (0 or 1).\n- Fuzzy Logic: Degree of truth (e.g., 0.7, 0.3).\n- Fuzzy allows more flexibility and smooth transitions between values.",
+      "embedding_text": "The slide compares Crisp Logic, which uses binary decisions (0 or 1), with Fuzzy Logic, which incorporates degrees of truth (e.g., 0.7, 0.3). It highlights that Fuzzy Logic allows for more flexibility and smoother transitions between values, illustrated with graphical representations."
+    },
+    {
+      "chunk_id": "2178b227",
+      "chunk_type": "definition",
+      "page": 4,
+      "concept": "Crisp Logic",
+      "content": "A type of logic that uses binary decisions, either 0 or 1, representing false or true.",
+      "embedding_text": "Crisp Logic: A type of logic that uses binary decisions, either 0 or 1, representing false or true."
+    },
+    {
+      "chunk_id": "c19feac6",
+      "chunk_type": "definition",
+      "page": 4,
+      "concept": "Fuzzy Logic",
+      "content": "A type of logic that allows for degrees of truth, represented by values between 0 and 1, enabling more flexibility and gradual transitions.",
+      "embedding_text": "Fuzzy Logic: A type of logic that allows for degrees of truth, represented by values between 0 and 1, enabling more flexibility and gradual transitions."
+    },
+    {
+      "chunk_id": "f308beae",
+      "chunk_type": "diagram",
+      "page": 4,
+      "diagram_type": "Graph",
+      "content": "A graph showing the transition of values in Fuzzy Logic, which gradually increases from 0 to 1.",
+      "embedding_text": "A graph showing the transition of values in Fuzzy Logic, which gradually increases from 0 to 1."
+    },
+    {
+      "chunk_id": "20409224",
+      "chunk_type": "diagram",
+      "page": 4,
+      "diagram_type": "Graph",
+      "content": "A graph showing the transition of values in Boolean (Crisp) Logic, which abruptly jumps from 0 to 1.",
+      "embedding_text": "A graph showing the transition of values in Boolean (Crisp) Logic, which abruptly jumps from 0 to 1."
+    },
+    {
+      "chunk_id": "dfd5351d",
+      "chunk_type": "exam_point",
+      "page": 4,
+      "content": "Understanding the fundamental difference between binary and degree-based logic systems.",
+      "embedding_text": "Understanding the fundamental difference between binary and degree-based logic systems."
+    },
+    {
+      "chunk_id": "bbfc9924",
+      "chunk_type": "exam_point",
+      "page": 4,
+      "content": "Recognizing the graphical representation of Fuzzy Logic and Crisp Logic.",
+      "embedding_text": "Recognizing the graphical representation of Fuzzy Logic and Crisp Logic."
+    },
+    {
+      "chunk_id": "657fb65d",
+      "chunk_type": "exam_point",
+      "page": 4,
+      "content": "Appreciating the flexibility and smooth transitions provided by Fuzzy Logic.",
+      "embedding_text": "Appreciating the flexibility and smooth transitions provided by Fuzzy Logic."
+    },
+    {
+      "chunk_id": "c86bb939",
+      "chunk_type": "summary",
+      "page": 5,
+      "title": "Fuzzy Logic vs. Probability",
+      "content": "The slide compares fuzzy logic and probability theory, highlighting their distinct focuses on describing degrees of truth or membership versus likelihood of events. It also categorizes their applications under uncertainty and vagueness, respectively, and lists related theories under each category.",
+      "keywords": [
+        "Fuzzy Logic",
+        "Probability",
+        "Likelihood",
+        "Degree of Truth",
+        "Membership",
+        "Imperfection",
+        "Uncertainty",
+        "Vagueness",
+        "Probability Theory",
+        "Possibility Theory",
+        "Dempster-Shafer",
+        "Fuzzy Set Theory"
+      ],
+      "raw_text": "- Probability: Describes likelihood of events.\n- Fuzzy Logic: Describes degree of truth or membership.\n- Fuzzy is not about chance, but about gradual belonging.\n\nImperfection\n├── Uncertainty\n│   ├── Probability Theory\n│   ├── Possibility Theory\n│   └── Dempster-Shafer\n└── Vagueness\n    ├── Fuzzy Set Theory\n    └── Fuzzy Logic",
+      "embedding_text": "The slide compares fuzzy logic and probability theory, highlighting their distinct focuses on describing degrees of truth or membership versus likelihood of events. It also categorizes their applications under uncertainty and vagueness, respectively, and lists related theories under each category."
+    },
+    {
+      "chunk_id": "470fe742",
+      "chunk_type": "definition",
+      "page": 5,
+      "concept": "Probability",
+      "content": "Describes the likelihood of events.",
+      "embedding_text": "Probability: Describes the likelihood of events."
+    },
+    {
+      "chunk_id": "f9f7b129",
+      "chunk_type": "definition",
+      "page": 5,
+      "concept": "Fuzzy Logic",
+      "content": "Describes the degree of truth or membership.",
+      "embedding_text": "Fuzzy Logic: Describes the degree of truth or membership."
+    },
+    {
+      "chunk_id": "a7f5c8a2",
+      "chunk_type": "definition",
+      "page": 5,
+      "concept": "Imperfection",
+      "content": "An overarching category that includes both uncertainty and vagueness.",
+      "embedding_text": "Imperfection: An overarching category that includes both uncertainty and vagueness."
+    },
+    {
+      "chunk_id": "2e7898c8",
+      "chunk_type": "definition",
+      "page": 5,
+      "concept": "Uncertainty",
+      "content": "Related to Probability Theory, Possibility Theory, and Dempster-Shafer Theory.",
+      "embedding_text": "Uncertainty: Related to Probability Theory, Possibility Theory, and Dempster-Shafer Theory."
+    },
+    {
+      "chunk_id": "7af27b06",
+      "chunk_type": "definition",
+      "page": 5,
+      "concept": "Vagueness",
+      "content": "Related to Fuzzy Set Theory and Fuzzy Logic.",
+      "embedding_text": "Vagueness: Related to Fuzzy Set Theory and Fuzzy Logic."
+    },
+    {
+      "chunk_id": "d9cc69b7",
+      "chunk_type": "diagram",
+      "page": 5,
+      "diagram_type": "Hierarchical Diagram",
+      "content": "A diagram showing 'Imperfection' branching into 'Uncertainty' and 'Vagueness'. 'Uncertainty' includes Probability Theory, Possibility Theory, and Dempster-Shafer. 'Vagueness' includes Fuzzy Set Theory and Fuzzy Logic.",
+      "embedding_text": "A diagram showing 'Imperfection' branching into 'Uncertainty' and 'Vagueness'. 'Uncertainty' includes Probability Theory, Possibility Theory, and Dempster-Shafer. 'Vagueness' includes Fuzzy Set Theory and Fuzzy Logic."
+    },
+    {
+      "chunk_id": "af9574c5",
+      "chunk_type": "exam_point",
+      "page": 5,
+      "content": "Understanding the difference between fuzzy logic and probability theory.",
+      "embedding_text": "Understanding the difference between fuzzy logic and probability theory."
+    },
+    {
+      "chunk_id": "77695f66",
+      "chunk_type": "exam_point",
+      "page": 5,
+      "content": "Recognizing the theories associated with uncertainty and vagueness.",
+      "embedding_text": "Recognizing the theories associated with uncertainty and vagueness."
+    },
+    {
+      "chunk_id": "8c46902b",
+      "chunk_type": "exam_point",
+      "page": 5,
+      "content": "Explaining the concept of gradual belonging in fuzzy logic.",
+      "embedding_text": "Explaining the concept of gradual belonging in fuzzy logic."
+    },
+    {
+      "chunk_id": "328ac9e2",
+      "chunk_type": "exam_point",
+      "page": 5,
+      "content": "Distinguishing between likelihood and degree of truth.",
+      "embedding_text": "Distinguishing between likelihood and degree of truth."
+    },
+    {
+      "chunk_id": "5b35cdf4",
+      "chunk_type": "summary",
+      "page": 6,
+      "title": "Fuzzy Logic vs. Probability",
+      "content": "The slide compares fuzzy logic and probability by highlighting their differences in focus, interpretation, and application. It uses a weather-related example to illustrate the distinction between probabilistic statements and fuzzy logic statements.",
+      "keywords": [
+        "Fuzzy Logic",
+        "Probability",
+        "Degree of Truth",
+        "Chance of Occurrence",
+        "Statistical Interpretation",
+        "Linguistic Interpretation",
+        "Approximate Reasoning",
+        "Risk Analysis",
+        "Weather Forecast",
+        "Humidity",
+        "Truth Value"
+      ],
+      "raw_text": "Fuzzy Logic vs. Probability\n\n• - For example, saying \"It will rain tomorrow with 70% probability\" (probability) is different from saying \"The weather is 70% humid\" (fuzziness).\n\nConcept\t\t\tProbability\t\t\tFuzzy Logic\nFocus\t\t\t\tChance of occurrence\t\tDegree of truth\nInterpretation\t\tStatistical\t\t\t\tLinguistic\nApplication\t\tRisk analysis\t\t\tApproximate reasoning",
+      "embedding_text": "The slide compares fuzzy logic and probability by highlighting their differences in focus, interpretation, and application. It uses a weather-related example to illustrate the distinction between probabilistic statements and fuzzy logic statements."
+    },
+    {
+      "chunk_id": "261b229a",
+      "chunk_type": "definition",
+      "page": 6,
+      "concept": "Probability",
+      "content": "A measure of the chance of occurrence of an event, often expressed as a percentage.",
+      "embedding_text": "Probability: A measure of the chance of occurrence of an event, often expressed as a percentage."
+    },
+    {
+      "chunk_id": "ad8b9261",
+      "chunk_type": "definition",
+      "page": 6,
+      "concept": "Fuzzy Logic",
+      "content": "A form of many-valued logic in which the truth values of variables may be any real number between 0 and 1, representing degrees of truth.",
+      "embedding_text": "Fuzzy Logic: A form of many-valued logic in which the truth values of variables may be any real number between 0 and 1, representing degrees of truth."
+    },
+    {
+      "chunk_id": "9d551264",
+      "chunk_type": "definition",
+      "page": 6,
+      "concept": "Degree of Truth",
+      "content": "The extent to which a proposition is considered true in fuzzy logic.",
+      "embedding_text": "Degree of Truth: The extent to which a proposition is considered true in fuzzy logic."
+    },
+    {
+      "chunk_id": "5f13d812",
+      "chunk_type": "definition",
+      "page": 6,
+      "concept": "Chance of Occurrence",
+      "content": "The likelihood that an event will happen, typically quantified in probability theory.",
+      "embedding_text": "Chance of Occurrence: The likelihood that an event will happen, typically quantified in probability theory."
+    },
+    {
+      "chunk_id": "4d772c43",
+      "chunk_type": "diagram",
+      "page": 6,
+      "diagram_type": "table",
+      "content": "A comparison table contrasting Probability and Fuzzy Logic across focus, interpretation, and application.",
+      "embedding_text": "A comparison table contrasting Probability and Fuzzy Logic across focus, interpretation, and application."
+    },
+    {
+      "chunk_id": "439bd650",
+      "chunk_type": "exam_point",
+      "page": 6,
+      "content": "Understanding the distinction between probabilistic statements and fuzzy logic statements",
+      "embedding_text": "Understanding the distinction between probabilistic statements and fuzzy logic statements"
+    },
+    {
+      "chunk_id": "1c9ef577",
+      "chunk_type": "exam_point",
+      "page": 6,
+      "content": "Recognizing the focus of probability (chance of occurrence) versus fuzzy logic (degree of truth)",
+      "embedding_text": "Recognizing the focus of probability (chance of occurrence) versus fuzzy logic (degree of truth)"
+    },
+    {
+      "chunk_id": "da1aa2b8",
+      "chunk_type": "exam_point",
+      "page": 6,
+      "content": "Identifying the applications of probability (risk analysis) and fuzzy logic (approximate reasoning)",
+      "embedding_text": "Identifying the applications of probability (risk analysis) and fuzzy logic (approximate reasoning)"
+    },
+    {
+      "chunk_id": "c8865da2",
+      "chunk_type": "exam_point",
+      "page": 6,
+      "content": "Differentiating between statistical and linguistic interpretations",
+      "embedding_text": "Differentiating between statistical and linguistic interpretations"
+    },
+    {
+      "chunk_id": "a571b2a8",
+      "chunk_type": "summary",
+      "page": 7,
+      "title": "Applications of Fuzzy Logic",
+      "content": "The slide discusses practical applications of fuzzy logic in various technological fields, including smart appliances, automotive systems, and control systems. It highlights how fuzzy logic is used to improve functionality and decision-making in everyday devices and systems.",
+      "keywords": [
+        "Fuzzy Logic",
+        "Smart Appliances",
+        "Washing Machines",
+        "Air Conditioners",
+        "Automotive Systems",
+        "ABS Braking",
+        "Control Systems",
+        "Robotics",
+        "Decision-Making Tools",
+        "Rice Cooker",
+        "Microcomputer"
+      ],
+      "raw_text": "Applications of Fuzzy Logic\n\n- Smart appliances (e.g., washing machines, air conditioners).\n- Automotive systems (e.g., ABS braking).\n- Control systems, robotics, decision-making tools.",
+      "embedding_text": "The slide discusses practical applications of fuzzy logic in various technological fields, including smart appliances, automotive systems, and control systems. It highlights how fuzzy logic is used to improve functionality and decision-making in everyday devices and systems."
+    },
+    {
+      "chunk_id": "c539f499",
+      "chunk_type": "definition",
+      "page": 7,
+      "concept": "Fuzzy Logic",
+      "content": "A form of many-valued logic in which the truth values of variables may be any real number between 0 and 1. It is used to handle the concept of partial truth, where the truth value may range between completely true and completely false.",
+      "embedding_text": "Fuzzy Logic: A form of many-valued logic in which the truth values of variables may be any real number between 0 and 1. It is used to handle the concept of partial truth, where the truth value may range between completely true and completely false."
+    },
+    {
+      "chunk_id": "4601e855",
+      "chunk_type": "definition",
+      "page": 7,
+      "concept": "Smart Appliances",
+      "content": "Household devices that incorporate advanced technologies, such as fuzzy logic, to optimize performance and user convenience.",
+      "embedding_text": "Smart Appliances: Household devices that incorporate advanced technologies, such as fuzzy logic, to optimize performance and user convenience."
+    },
+    {
+      "chunk_id": "a45b7a35",
+      "chunk_type": "definition",
+      "page": 7,
+      "concept": "ABS Braking",
+      "content": "Anti-lock Braking System, which uses fuzzy logic to prevent wheel lock-up during braking, improving vehicle control and safety.",
+      "embedding_text": "ABS Braking: Anti-lock Braking System, which uses fuzzy logic to prevent wheel lock-up during braking, improving vehicle control and safety."
+    },
+    {
+      "chunk_id": "3fbcca3d",
+      "chunk_type": "diagram",
+      "page": 7,
+      "diagram_type": "illustration",
+      "content": "An image of a car with a close button indicating ABS braking system functionality.",
+      "embedding_text": "An image of a car with a close button indicating ABS braking system functionality."
+    },
+    {
+      "chunk_id": "d7a39fd0",
+      "chunk_type": "diagram",
+      "page": 7,
+      "diagram_type": "product_image",
+      "content": "A rice cooker with fuzzy logic controls, showing different cooking options.",
+      "embedding_text": "A rice cooker with fuzzy logic controls, showing different cooking options."
+    },
+    {
+      "chunk_id": "7ab093ff",
+      "chunk_type": "exam_point",
+      "page": 7,
+      "content": "Understanding how fuzzy logic is applied in smart appliances like washing machines and air conditioners.",
+      "embedding_text": "Understanding how fuzzy logic is applied in smart appliances like washing machines and air conditioners."
+    },
+    {
+      "chunk_id": "ca48eb30",
+      "chunk_type": "exam_point",
+      "page": 7,
+      "content": "Recognizing the role of fuzzy logic in automotive systems, particularly in ABS braking.",
+      "embedding_text": "Recognizing the role of fuzzy logic in automotive systems, particularly in ABS braking."
+    },
+    {
+      "chunk_id": "6844c0cc",
+      "chunk_type": "exam_point",
+      "page": 7,
+      "content": "Identifying the use of fuzzy logic in control systems, robotics, and decision-making tools.",
+      "embedding_text": "Identifying the use of fuzzy logic in control systems, robotics, and decision-making tools."
+    },
+    {
+      "chunk_id": "82d27f03",
+      "chunk_type": "summary",
+      "page": 8,
+      "title": "Fuzzy Sets",
+      "content": "The slide introduces the concept of fuzzy sets, explaining how they assign a degree of membership between 0 and 1 to elements. It also covers the types of membership functions and provides visual representations of discrete and continuous universes. The slide includes mathematical notations for fuzzy sets in both continuous and discrete cases.",
+      "keywords": [
+        "Fuzzy Sets",
+        "Membership Function",
+        "Degree of Membership",
+        "Discrete Universe",
+        "Continuous Universe",
+        "Triangular Membership Function",
+        "Trapezoidal Membership Function",
+        "Gaussian Membership Function",
+        "Membership Grade",
+        "Fuzzy Set Notation"
+      ],
+      "raw_text": "- A fuzzy set assigns a value (0 to 1) to show how much an element belongs.\n- Membership function defines this degree (e.g., triangular, trapezoidal, Gaussian).",
+      "embedding_text": "The slide introduces the concept of fuzzy sets, explaining how they assign a degree of membership between 0 and 1 to elements. It also covers the types of membership functions and provides visual representations of discrete and continuous universes. The slide includes mathematical notations for fuzzy sets in both continuous and discrete cases."
+    },
+    {
+      "chunk_id": "4e9be3d4",
+      "chunk_type": "definition",
+      "page": 8,
+      "concept": "Fuzzy Set",
+      "content": "A set that assigns a value between 0 and 1 to indicate the degree to which an element belongs to the set.",
+      "embedding_text": "Fuzzy Set: A set that assigns a value between 0 and 1 to indicate the degree to which an element belongs to the set."
+    },
+    {
+      "chunk_id": "69f7dd8c",
+      "chunk_type": "definition",
+      "page": 8,
+      "concept": "Membership Function",
+      "content": "A function that defines the degree of membership of an element in a fuzzy set, such as triangular, trapezoidal, or Gaussian functions.",
+      "embedding_text": "Membership Function: A function that defines the degree of membership of an element in a fuzzy set, such as triangular, trapezoidal, or Gaussian functions."
+    },
+    {
+      "chunk_id": "5ad56a0a",
+      "chunk_type": "formula",
+      "page": 8,
+      "formula": {
+        "type": "Continuous Fuzzy Set",
+        "formula": "F = ∫ μ_F(x) / x"
+      },
+      "embedding_text": {
+        "type": "Continuous Fuzzy Set",
+        "formula": "F = ∫ μ_F(x) / x"
+      }
+    },
+    {
+      "chunk_id": "1a6eebde",
+      "chunk_type": "formula",
+      "page": 8,
+      "formula": {
+        "type": "Discrete Fuzzy Set",
+        "formula": "F = Σ μ_F(x) / x"
+      },
+      "embedding_text": {
+        "type": "Discrete Fuzzy Set",
+        "formula": "F = Σ μ_F(x) / x"
+      }
+    },
+    {
+      "chunk_id": "8ec575c5",
+      "chunk_type": "diagram",
+      "page": 8,
+      "diagram_type": "Bar Chart",
+      "content": "Represents a discrete universe membership function for the number of children.",
+      "embedding_text": "Represents a discrete universe membership function for the number of children."
+    },
+    {
+      "chunk_id": "e6631679",
+      "chunk_type": "diagram",
+      "page": 8,
+      "diagram_type": "Line Graph",
+      "content": "Represents a continuous universe membership function for age.",
+      "embedding_text": "Represents a continuous universe membership function for age."
+    },
+    {
+      "chunk_id": "52c60189",
+      "chunk_type": "exam_point",
+      "page": 8,
+      "content": "Understanding the concept of fuzzy sets and their use in representing partial membership.",
+      "embedding_text": "Understanding the concept of fuzzy sets and their use in representing partial membership."
+    },
+    {
+      "chunk_id": "10ab49e3",
+      "chunk_type": "exam_point",
+      "page": 8,
+      "content": "Recognizing different types of membership functions and their graphical representations.",
+      "embedding_text": "Recognizing different types of membership functions and their graphical representations."
+    },
+    {
+      "chunk_id": "427e7275",
+      "chunk_type": "exam_point",
+      "page": 8,
+      "content": "Differentiating between discrete and continuous fuzzy sets.",
+      "embedding_text": "Differentiating between discrete and continuous fuzzy sets."
+    },
+    {
+      "chunk_id": "42cda646",
+      "chunk_type": "exam_point",
+      "page": 8,
+      "content": "Applying the formulas for continuous and discrete fuzzy sets.",
+      "embedding_text": "Applying the formulas for continuous and discrete fuzzy sets."
+    },
+    {
+      "chunk_id": "933163d9",
+      "chunk_type": "summary",
+      "page": 9,
+      "title": "Discrete vs. Continuous Systems",
+      "content": "The slide compares discrete and continuous systems, highlighting their definitions and the application of fuzzy logic in both contexts.",
+      "keywords": [
+        "Discrete Systems",
+        "Continuous Systems",
+        "Fuzzy Logic",
+        "Separate Values",
+        "Continuous Range",
+        "Integer Values"
+      ],
+      "raw_text": "Discrete vs. Continuous Systems\n\n• - Discrete Systems: Defined at separate values (e.g., integers).\n• - Continuous Systems: Defined over a continuous range.\n• - Fuzzy logic can be applied to both types, but behaves differently based on the system.",
+      "embedding_text": "The slide compares discrete and continuous systems, highlighting their definitions and the application of fuzzy logic in both contexts."
+    },
+    {
+      "chunk_id": "f064bd2c",
+      "chunk_type": "definition",
+      "page": 9,
+      "concept": "Discrete Systems",
+      "content": "Systems defined at separate values, such as integers.",
+      "embedding_text": "Discrete Systems: Systems defined at separate values, such as integers."
+    },
+    {
+      "chunk_id": "485b9a54",
+      "chunk_type": "definition",
+      "page": 9,
+      "concept": "Continuous Systems",
+      "content": "Systems defined over a continuous range.",
+      "embedding_text": "Continuous Systems: Systems defined over a continuous range."
+    },
+    {
+      "chunk_id": "05db7bb4",
+      "chunk_type": "exam_point",
+      "page": 9,
+      "content": "Understanding the distinction between discrete and continuous systems is crucial for applying fuzzy logic correctly.",
+      "embedding_text": "Understanding the distinction between discrete and continuous systems is crucial for applying fuzzy logic correctly."
+    },
+    {
+      "chunk_id": "40f2be6f",
+      "chunk_type": "exam_point",
+      "page": 9,
+      "content": "Recognize that fuzzy logic behaves differently depending on whether it is applied to discrete or continuous systems.",
+      "embedding_text": "Recognize that fuzzy logic behaves differently depending on whether it is applied to discrete or continuous systems."
+    },
+    {
+      "chunk_id": "2767d130",
+      "chunk_type": "summary",
+      "page": 10,
+      "title": "Membership Functions",
+      "content": "The slide explains the concept of membership functions in fuzzy sets, which assign a degree of membership between 0 and 1 to elements. It includes various types of membership functions and their graphical representations.",
+      "keywords": [
+        "Fuzzy Set",
+        "Membership Function",
+        "Degree of Membership",
+        "Singleton",
+        "Gaussian",
+        "Generalized Bell",
+        "Sigmoidal",
+        "Triangular",
+        "Trapezoidal",
+        "Membership Value"
+      ],
+      "raw_text": "Membership Functions\n\n• A fuzzy set assigns a value (0 to 1) to show how much an element belongs.\n• Membership function defines this degree (e.g., triangular, trapezoidal, Gaussian).",
+      "embedding_text": "The slide explains the concept of membership functions in fuzzy sets, which assign a degree of membership between 0 and 1 to elements. It includes various types of membership functions and their graphical representations."
+    },
+    {
+      "chunk_id": "e59b26ec",
+      "chunk_type": "definition",
+      "page": 10,
+      "concept": "Fuzzy Set",
+      "content": "A set that assigns a value between 0 and 1 to indicate the degree to which an element belongs to the set.",
+      "embedding_text": "Fuzzy Set: A set that assigns a value between 0 and 1 to indicate the degree to which an element belongs to the set."
+    },
+    {
+      "chunk_id": "b51bc696",
+      "chunk_type": "definition",
+      "page": 10,
+      "concept": "Membership Function",
+      "content": "A function that defines the degree of membership of an element in a fuzzy set.",
+      "embedding_text": "Membership Function: A function that defines the degree of membership of an element in a fuzzy set."
+    },
+    {
+      "chunk_id": "aaae34b2",
+      "chunk_type": "diagram",
+      "page": 10,
+      "diagram_type": "Graphs of Membership Functions",
+      "content": "Six different types of membership functions are shown: Singleton, Gaussian, Generalized Bell, Sigmoidal, Triangular, and Trapezoidal.",
+      "embedding_text": "Six different types of membership functions are shown: Singleton, Gaussian, Generalized Bell, Sigmoidal, Triangular, and Trapezoidal."
+    },
+    {
+      "chunk_id": "77b8d0df",
+      "chunk_type": "exam_point",
+      "page": 10,
+      "content": "Understanding the concept of fuzzy sets and membership functions.",
+      "embedding_text": "Understanding the concept of fuzzy sets and membership functions."
+    },
+    {
+      "chunk_id": "135e885c",
+      "chunk_type": "exam_point",
+      "page": 10,
+      "content": "Identifying and describing different types of membership functions.",
+      "embedding_text": "Identifying and describing different types of membership functions."
+    },
+    {
+      "chunk_id": "05ee0bb7",
+      "chunk_type": "exam_point",
+      "page": 10,
+      "content": "Recognizing the graphical representation of membership functions.",
+      "embedding_text": "Recognizing the graphical representation of membership functions."
+    }
+  ]
+}

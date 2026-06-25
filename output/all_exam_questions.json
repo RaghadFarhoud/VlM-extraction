@@ -1,0 +1,1850 @@
+{
+  "document_id": "all_exams",
+  "total_questions": 31,
+  "questions": [
+    {
+      "question_id": "q_001_6854",
+      "question_type": "multiple_choice",
+      "question": "اختار الإجابة الأكثر صحة لكل سؤال من الأسئلة التالية: 1: لتكن لدينا المجموعة الصبابية التالية: A=0.3/2+0.4/3+0.2/4+0.1/5",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.2",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "0.4",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "0.6",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "0.8",
+          "is_correct": false
+        },
+        {
+          "label": "E",
+          "text": "0",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "topic": "Fuzzy sets and extension principle",
+      "academic": {
+        "knowledge_points": [
+          "Extension principle in fuzzy sets",
+          "Membership function operations"
+        ],
+        "cognitive_level": "apply",
+        "difficulty": "medium",
+        "classification_confidence": 0.95
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "choose",
+          "calculate"
+        ],
+        "reasoning_steps": 3,
+        "distractor_pattern": "common misconceptions about fuzzy set operations",
+        "explanation": ""
+      },
+      "references_figure": false,
+      "references_formula": true,
+      "raw_text": "ما هو ناتج (A+A)(7) باستخدام (extension principle)",
+      "source": {
+        "document_id": "exam1",
+        "page": 1
+      },
+      "embedding_text": "اختار الإجابة الأكثر صحة لكل سؤال من الأسئلة التالية: 1: لتكن لدينا المجموعة الصبابية التالية: A=0.3/2+0.4/3+0.2/4+0.1/5 | A: 0.2 | B: 0.4 | C: 0.6 | D: 0.8 | E: 0 | Topic: Fuzzy sets and extension principle | Concepts: Extension principle in fuzzy sets, Membership function operations"
+    },
+    {
+      "question_id": "q_002_505c",
+      "question_type": "multiple_choice",
+      "question": "اختار العبارة الخاطئة مما يلي:",
+      "options": [
+        {
+          "label": "A",
+          "text": "fuzzy number يمكن تمثيلها كعدد صبابي",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "ان حالة المتحول اللغوي يمكن تمثيلها كعدد صبابي",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "يمكن توليد مصطلحات لغوية جديدة من مصطلحات موجودة",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "يمكن في بعض الأحيان تعريف علاقة ترابط بين المصطلحات اللغوية للحصول على مصطلحات لغوية جديدة",
+          "is_correct": false
+        },
+        {
+          "label": "E",
+          "text": "يمكن تطبيق الحساب الصبابي على المصطلحات اللغوية والحصول على مصطلحات جديدة",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "E",
+      "topic": "Fuzzy logic and linguistic variables",
+      "academic": {
+        "knowledge_points": [
+          "Linguistic variables",
+          "Fuzzy logic terms"
+        ],
+        "cognitive_level": "analyze",
+        "difficulty": "hard",
+        "classification_confidence": 0.9
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "choose",
+          "identify"
+        ],
+        "reasoning_steps": 2,
+        "distractor_pattern": "misleading statements about fuzzy logic",
+        "explanation": ""
+      },
+      "references_figure": false,
+      "references_formula": false,
+      "raw_text": "",
+      "source": {
+        "document_id": "exam1",
+        "page": 1
+      },
+      "embedding_text": "اختار العبارة الخاطئة مما يلي: | A: fuzzy number يمكن تمثيلها كعدد صبابي | B: ان حالة المتحول اللغوي يمكن تمثيلها كعدد صبابي | C: يمكن توليد مصطلحات لغوية جديدة من مصطلحات موجودة | D: يمكن في بعض الأحيان تعريف علاقة ترابط بين المصطلحات اللغوية للحصول على مصطلحات لغوية جديدة | E: يمكن تطبيق الحساب الصبابي على المصطلحات اللغوية والحصول على مصطلحات جديدة | Topic: Fuzzy logic and linguistic variables | Concepts: Linguistic variables, Fuzzy logic terms"
+    },
+    {
+      "question_id": "q_003_c317",
+      "question_type": "multiple_choice",
+      "question": "إذا كانت لدينا المجموعة الصبابية التالية التي تدل على العبارة \"البيت ذو قيمة عالية\": p(x) = {0 if x < 50000, (x-50000)/50000 if 50000 ≤ x ≤ 100000, 1 if x > 100000} وكن المجموعة الصبابية التالية تدل على العبارة \"حولي ثالثة\": t(x) = {1 - |x-3|/2 if x ∈ [1,5], 0 otherwise. ما هي قيمة الحقيقة للعبارة التالية: \"هذا البيت ذو قيمة عالية عند هذا المكاتب\":",
+      "options": [
+        {
+          "label": "A",
+          "text": "0",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "0.2",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "0.4",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "0.6",
+          "is_correct": true
+        },
+        {
+          "label": "E",
+          "text": "0.8",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "D",
+      "topic": "Fuzzy set operations and truth values",
+      "academic": {
+        "knowledge_points": [
+          "Fuzzy set membership functions",
+          "Fuzzy logic operations"
+        ],
+        "cognitive_level": "apply",
+        "difficulty": "hard",
+        "classification_confidence": 0.92
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "calculate",
+          "determine"
+        ],
+        "reasoning_steps": 4,
+        "distractor_pattern": "incorrect fuzzy membership calculations",
+        "explanation": ""
+      },
+      "references_figure": false,
+      "references_formula": true,
+      "raw_text": "",
+      "source": {
+        "document_id": "exam1",
+        "page": 1
+      },
+      "embedding_text": "إذا كانت لدينا المجموعة الصبابية التالية التي تدل على العبارة \"البيت ذو قيمة عالية\": p(x) = {0 if x < 50000, (x-50000)/50000 if 50000 ≤ x ≤ 100000, 1 if x > 100000} وكن المجموعة الصبابية التالية تدل على العبارة \"حولي ثالثة\": t(x) = {1 - |x-3|/2 if x ∈ [1,5], 0 otherwise. ما هي قيمة الحقيقة للعبارة التالية: \"هذا البيت ذو قيمة عالية عند هذا المكاتب\": | A: 0 | B: 0.2 | C: 0.4 | D: 0.6 | E: 0.8 | Topic: Fuzzy set operations and truth values | Concepts: Fuzzy set membership functions, Fuzzy logic operations"
+    },
+    {
+      "question_id": "q_004_4e7f",
+      "question_type": "multiple_choice",
+      "question": "أي من التوابع التالية ممكن أن يكون متمم صبابي:",
+      "options": [
+        {
+          "label": "A",
+          "text": "c(x) = 2 - x",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "c(x) = (1-2x)/(1+5x)",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "c(x) = (x-1)^2",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "كل الإجابات السابقة صحيحة",
+          "is_correct": false
+        },
+        {
+          "label": "E",
+          "text": "كل الإجابات السابقة خاطئة",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "topic": "Fuzzy complement functions",
+      "academic": {
+        "knowledge_points": [
+          "Fuzzy complement",
+          "Membership function properties"
+        ],
+        "cognitive_level": "understand",
+        "difficulty": "medium",
+        "classification_confidence": 0.95
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "identify",
+          "determine"
+        ],
+        "reasoning_steps": 3,
+        "distractor_pattern": "incorrect function forms",
+        "explanation": ""
+      },
+      "references_figure": false,
+      "references_formula": true,
+      "raw_text": "",
+      "source": {
+        "document_id": "exam1",
+        "page": 1
+      },
+      "embedding_text": "أي من التوابع التالية ممكن أن يكون متمم صبابي: | A: c(x) = 2 - x | B: c(x) = (1-2x)/(1+5x) | C: c(x) = (x-1)^2 | D: كل الإجابات السابقة صحيحة | E: كل الإجابات السابقة خاطئة | Topic: Fuzzy complement functions | Concepts: Fuzzy complement, Membership function properties"
+    },
+    {
+      "question_id": "q_005_3fac",
+      "question_type": "multiple_choice",
+      "question": "ليكن لدينا المجموع عطان الصبابيتين التاليتين: A=0.1/1+0.2/2+0.3/3+0.2/4+0.1/5 B=0.2/1+0.3/2+0.4/3+0.1/4 ما هي قيمة RT(A'/A)(0.1)",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.2",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "0.3",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "0.5",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "0.9",
+          "is_correct": false
+        },
+        {
+          "label": "E",
+          "text": "1",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "topic": "Fuzzy set operations and relative terms",
+      "academic": {
+        "knowledge_points": [
+          "Fuzzy set relative terms",
+          "Fuzzy arithmetic"
+        ],
+        "cognitive_level": "apply",
+        "difficulty": "hard",
+        "classification_confidence": 0.85
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "calculate",
+          "determine"
+        ],
+        "reasoning_steps": 4,
+        "distractor_pattern": "misinterpretation of fuzzy arithmetic operations",
+        "explanation": ""
+      },
+      "references_figure": false,
+      "references_formula": true,
+      "raw_text": "",
+      "source": {
+        "document_id": "exam1",
+        "page": 1
+      },
+      "embedding_text": "ليكن لدينا المجموع عطان الصبابيتين التاليتين: A=0.1/1+0.2/2+0.3/3+0.2/4+0.1/5 B=0.2/1+0.3/2+0.4/3+0.1/4 ما هي قيمة RT(A'/A)(0.1) | A: 0.2 | B: 0.3 | C: 0.5 | D: 0.9 | E: 1 | Topic: Fuzzy set operations and relative terms | Concepts: Fuzzy set relative terms, Fuzzy arithmetic"
+    },
+    {
+      "question_id": "q_006_bcd7",
+      "question_type": "multiple_choice",
+      "question": "If x is A then y is B",
+      "options": [
+        {
+          "label": "A",
+          "text": "لا يمكن أن نستنتج",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "يمكن استنتاج أن x is A",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "نستنتج أن y is B",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "نستنتج أن x is A",
+          "is_correct": false
+        },
+        {
+          "label": "E",
+          "text": "نستنتج أن x is B",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "topic": "compositional rule of inference",
+      "academic": {
+        "knowledge_points": [
+          "compositional rule of inference",
+          "fuzzy logic implication"
+        ],
+        "cognitive_level": "apply",
+        "difficulty": "medium",
+        "classification_confidence": 0.95
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "نستنتج",
+          "استنتاج"
+        ],
+        "reasoning_steps": 2,
+        "distractor_pattern": "incorrect assumptions about direct inference",
+        "explanation": ""
+      },
+      "references_figure": false,
+      "references_formula": true,
+      "raw_text": "If x is A then y is B\nوكانت لدينا الحقيقة: y is B\nما ذا يمكن أن نستنتج؟",
+      "source": {
+        "document_id": "exam1",
+        "page": 2
+      },
+      "embedding_text": "If x is A then y is B | A: لا يمكن أن نستنتج | B: يمكن استنتاج أن x is A | C: نستنتج أن y is B | D: نستنتج أن x is A | E: نستنتج أن x is B | Topic: compositional rule of inference | Concepts: compositional rule of inference, fuzzy logic implication"
+    },
+    {
+      "question_id": "q_007_72e9",
+      "question_type": "multiple_choice",
+      "question": "ما هو عدد الطلب المتوقع على العبارة التالية: \"من الممكن أن يكون عدد الطلبات هو حوالي: \"",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.621",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "0.788",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "0.856",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "0.94",
+          "is_correct": false
+        },
+        {
+          "label": "E",
+          "text": "1",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "topic": "probability and expected value",
+      "academic": {
+        "knowledge_points": [
+          "expected value calculation",
+          "fuzzy probability"
+        ],
+        "cognitive_level": "apply",
+        "difficulty": "medium",
+        "classification_confidence": 0.95
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "تقدير",
+          "حساب"
+        ],
+        "reasoning_steps": 3,
+        "distractor_pattern": "incorrect probability values",
+        "explanation": ""
+      },
+      "references_figure": true,
+      "references_formula": true,
+      "raw_text": "ما هي قيمة الحقيقية للمتغير على العبارة التالية: \"من الممكن أن يكون عدد الطلبات هو حوالي:\"",
+      "source": {
+        "document_id": "exam1",
+        "page": 2
+      },
+      "embedding_text": "ما هو عدد الطلب المتوقع على العبارة التالية: \"من الممكن أن يكون عدد الطلبات هو حوالي: \" | A: 0.621 | B: 0.788 | C: 0.856 | D: 0.94 | E: 1 | Topic: probability and expected value | Concepts: expected value calculation, fuzzy probability"
+    },
+    {
+      "question_id": "q_008_044f",
+      "question_type": "multiple_choice",
+      "question": "كيف نحسب درجة التوافق بين مجموعتين ضبابيتين A,B",
+      "options": [
+        {
+          "label": "A",
+          "text": "h(A ∩ B)",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "sup_x∈X min[A(x), b(x)]",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "|supp(A ∪ B)|",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "A و B",
+          "is_correct": false
+        },
+        {
+          "label": "E",
+          "text": "كل الإجابات السابقة صحيحة",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "topic": "degree of consistency in fuzzy sets",
+      "academic": {
+        "knowledge_points": [
+          "fuzzy set intersection",
+          "degree of consistency"
+        ],
+        "cognitive_level": "understand",
+        "difficulty": "medium",
+        "classification_confidence": 0.95
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "نحسب",
+          "تقدير"
+        ],
+        "reasoning_steps": 2,
+        "distractor_pattern": "incorrect formulas for consistency",
+        "explanation": ""
+      },
+      "references_figure": false,
+      "references_formula": true,
+      "raw_text": "كيف نحسب درجة التوافق بين مجموعتين ضبابيتين A,B",
+      "source": {
+        "document_id": "exam1",
+        "page": 2
+      },
+      "embedding_text": "كيف نحسب درجة التوافق بين مجموعتين ضبابيتين A,B | A: h(A ∩ B) | B: sup_x∈X min[A(x), b(x)] | C: |supp(A ∪ B)| | D: A و B | E: كل الإجابات السابقة صحيحة | Topic: degree of consistency in fuzzy sets | Concepts: fuzzy set intersection, degree of consistency"
+    },
+    {
+      "question_id": "q_009_e504",
+      "question_type": "multiple_choice",
+      "question": "إذا كانت مجموعة الضبابية A هي أحد عناصر fuzzy pseudopartition تحققه بعض الشروط منها:",
+      "options": [
+        {
+          "label": "A",
+          "text": "A is normal",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "supp(A) غير خالية",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "h(A) < 1",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "|A| < n",
+          "is_correct": false
+        },
+        {
+          "label": "E",
+          "text": "كل ما سبق هي شروط تحققه",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "topic": "fuzzy pseudopartition",
+      "academic": {
+        "knowledge_points": [
+          "fuzzy pseudopartition",
+          "normal fuzzy sets"
+        ],
+        "cognitive_level": "understand",
+        "difficulty": "medium",
+        "classification_confidence": 0.95
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "تحقق",
+          "تكون"
+        ],
+        "reasoning_steps": 2,
+        "distractor_pattern": "incorrect conditions for fuzzy pseudopartition",
+        "explanation": ""
+      },
+      "references_figure": false,
+      "references_formula": false,
+      "raw_text": "إذا كانت مجموعة الضبابية A هي أحد عناصر fuzzy pseudopartition تحققه بعض الشروط منها:",
+      "source": {
+        "document_id": "exam1",
+        "page": 2
+      },
+      "embedding_text": "إذا كانت مجموعة الضبابية A هي أحد عناصر fuzzy pseudopartition تحققه بعض الشروط منها: | A: A is normal | B: supp(A) غير خالية | C: h(A) < 1 | D: |A| < n | E: كل ما سبق هي شروط تحققه | Topic: fuzzy pseudopartition | Concepts: fuzzy pseudopartition, normal fuzzy sets"
+    },
+    {
+      "question_id": "q_010_b2d9",
+      "question_type": "multiple_choice",
+      "question": "لا يمكن أن يكون \"مجموعة خالية\" مجموعة A \"مجموعة خالية\" عندما تكون:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Convex",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "supp(A) متقطعة",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "تكون A مجموعة خالية",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "هي دائمة مجموعة خالية بدون شروط",
+          "is_correct": false
+        },
+        {
+          "label": "E",
+          "text": "لا شيء مما سبق",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "topic": "fuzzy sets properties",
+      "academic": {
+        "knowledge_points": [
+          "empty fuzzy sets",
+          "fuzzy set properties"
+        ],
+        "cognitive_level": "analyze",
+        "difficulty": "hard",
+        "classification_confidence": 0.95
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "تكون",
+          "يمكن"
+        ],
+        "reasoning_steps": 3,
+        "distractor_pattern": "incorrect properties of fuzzy sets",
+        "explanation": ""
+      },
+      "references_figure": false,
+      "references_formula": false,
+      "raw_text": "لا يمكن أن يكون \"مجموعة خالية\" مجموعة A \"مجموعة خالية\" عندما تكون:",
+      "source": {
+        "document_id": "exam1",
+        "page": 2
+      },
+      "embedding_text": "لا يمكن أن يكون \"مجموعة خالية\" مجموعة A \"مجموعة خالية\" عندما تكون: | A: Convex | B: supp(A) متقطعة | C: تكون A مجموعة خالية | D: هي دائمة مجموعة خالية بدون شروط | E: لا شيء مما سبق | Topic: fuzzy sets properties | Concepts: empty fuzzy sets, fuzzy set properties"
+    },
+    {
+      "question_id": "q_011_1804",
+      "question_type": "multiple_choice",
+      "question": "أي مما يلي لا يمكن أن يكون اقتراحا ضبابيا؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "f(a,b) = 1 - a + ab",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "f(a,b) = b if a = 1 otherwise 1",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "f(a,b) = max(1 - a, min(a,b))",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "f(a,b) = min(1 - a, b)",
+          "is_correct": true
+        },
+        {
+          "label": "E",
+          "text": "كل ما سبق ممكن أن يكون اقتراحا ضبابيا",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "D",
+      "topic": "fuzzy implication",
+      "academic": {
+        "knowledge_points": [
+          "fuzzy implication functions"
+        ],
+        "cognitive_level": "analyze",
+        "difficulty": "hard",
+        "classification_confidence": 0.95
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "يمكن",
+          "اقتراح"
+        ],
+        "reasoning_steps": 4,
+        "distractor_pattern": "incorrect fuzzy implication formulas",
+        "explanation": ""
+      },
+      "references_figure": false,
+      "references_formula": true,
+      "raw_text": "أي مما يلي لا يمكن أن يكون اقتراحا ضبابيا؟",
+      "source": {
+        "document_id": "exam1",
+        "page": 2
+      },
+      "embedding_text": "أي مما يلي لا يمكن أن يكون اقتراحا ضبابيا؟ | A: f(a,b) = 1 - a + ab | B: f(a,b) = b if a = 1 otherwise 1 | C: f(a,b) = max(1 - a, min(a,b)) | D: f(a,b) = min(1 - a, b) | E: كل ما سبق ممكن أن يكون اقتراحا ضبابيا | Topic: fuzzy implication | Concepts: fuzzy implication functions"
+    },
+    {
+      "question_id": "q_012_fa94",
+      "question_type": "multiple_choice",
+      "question": "لتكن لدينا العلاقة الصبائية التالية:",
+      "options": [
+        {
+          "label": "A",
+          "text": "انعكاسية",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "تناظرية",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "توافق",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "كل ما سبق صحيح",
+          "is_correct": true
+        },
+        {
+          "label": "E",
+          "text": "كل ما سبق خطأ",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "D",
+      "topic": "Properties of fuzzy relations",
+      "academic": {
+        "knowledge_points": [
+          "Fuzzy relation properties",
+          "Reflexivity",
+          "Symmetry",
+          "Transitivity"
+        ],
+        "cognitive_level": "understand",
+        "difficulty": "medium",
+        "classification_confidence": 0.95
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "consider",
+          "determine"
+        ],
+        "reasoning_steps": 2,
+        "distractor_pattern": "partial properties",
+        "explanation": ""
+      },
+      "references_figure": true,
+      "references_formula": false,
+      "raw_text": "لتكن لدينا العلاقة الصبائية التالية: \n [1 0.7 0.4 0.3; 0.7 1 0.2 0.2; 0.4 0.2 1 0.4; 0.3 0.2 0.4 1] \n ان العلاقة السابقة: ",
+      "source": {
+        "document_id": "exam1",
+        "page": 3
+      },
+      "embedding_text": "لتكن لدينا العلاقة الصبائية التالية: | A: انعكاسية | B: تناظرية | C: توافق | D: كل ما سبق صحيح | E: كل ما سبق خطأ | Topic: Properties of fuzzy relations | Concepts: Fuzzy relation properties, Reflexivity, Symmetry, Transitivity"
+    },
+    {
+      "question_id": "q_013_8bb3",
+      "question_type": "multiple_choice",
+      "question": "تتمة للسؤال السابق: ما هو عدد العناصر التي تنتمي إلى كل من المجموعات التالية عندما α=0.5",
+      "options": [
+        {
+          "label": "A",
+          "text": "1",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "2",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "3",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "4",
+          "is_correct": false
+        },
+        {
+          "label": "E",
+          "text": "5",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "topic": "Alpha-cut and cardinality of fuzzy sets",
+      "academic": {
+        "knowledge_points": [
+          "Alpha-cut",
+          "Fuzzy set cardinality"
+        ],
+        "cognitive_level": "apply",
+        "difficulty": "medium",
+        "classification_confidence": 0.95
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "determine",
+          "count"
+        ],
+        "reasoning_steps": 3,
+        "distractor_pattern": "incorrect counts",
+        "explanation": ""
+      },
+      "references_figure": true,
+      "references_formula": false,
+      "raw_text": "تتمة للسؤال السابق: ما هو عدد العناصر التي تنتمي إلى كل من المجموعات التالية عندما α=0.5",
+      "source": {
+        "document_id": "exam1",
+        "page": 3
+      },
+      "embedding_text": "تتمة للسؤال السابق: ما هو عدد العناصر التي تنتمي إلى كل من المجموعات التالية عندما α=0.5 | A: 1 | B: 2 | C: 3 | D: 4 | E: 5 | Topic: Alpha-cut and cardinality of fuzzy sets | Concepts: Alpha-cut, Fuzzy set cardinality"
+    },
+    {
+      "question_id": "q_014_dfef",
+      "question_type": "multiple_choice",
+      "question": "في الخوارزميات الجينية يمكن الانتقال لحل أفضل وبعيدا عن النهاية الصغرى المحلية عن طريق:",
+      "options": [
+        {
+          "label": "A",
+          "text": "الاختيار",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "الطفرات",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "التزاوج",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "كل الإجابات خاطئة",
+          "is_correct": false
+        },
+        {
+          "label": "E",
+          "text": "تطبيق الوظيفة الخاطئة",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "topic": "Genetic algorithms and escaping local minima",
+      "academic": {
+        "knowledge_points": [
+          "Genetic algorithms",
+          "Mutation",
+          "Crossover",
+          "Selection"
+        ],
+        "cognitive_level": "understand",
+        "difficulty": "medium",
+        "classification_confidence": 0.95
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "transition",
+          "escape"
+        ],
+        "reasoning_steps": 2,
+        "distractor_pattern": "incorrect genetic operations",
+        "explanation": ""
+      },
+      "references_figure": false,
+      "references_formula": false,
+      "raw_text": "في الخوارزميات الجينية يمكن الانتقال لحل أفضل وبعيدا عن النهاية الصغرى المحلية عن طريق:",
+      "source": {
+        "document_id": "exam1",
+        "page": 3
+      },
+      "embedding_text": "في الخوارزميات الجينية يمكن الانتقال لحل أفضل وبعيدا عن النهاية الصغرى المحلية عن طريق: | A: الاختيار | B: الطفرات | C: التزاوج | D: كل الإجابات خاطئة | E: تطبيق الوظيفة الخاطئة | Topic: Genetic algorithms and escaping local minima | Concepts: Genetic algorithms, Mutation, Crossover, Selection"
+    },
+    {
+      "question_id": "q_015_9f35",
+      "question_type": "fill_blank",
+      "question": "لتكن المجموعة الصبائية التالية:",
+      "options": [],
+      "correct_answer": "A=0.8/10 + 0.6/20 + 0.4/30 + 0.2/40",
+      "topic": "Fuzzy set notation",
+      "academic": {
+        "knowledge_points": [
+          "Fuzzy set representation"
+        ],
+        "cognitive_level": "remember",
+        "difficulty": "easy",
+        "classification_confidence": 0.95
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "write",
+          "define"
+        ],
+        "reasoning_steps": 1,
+        "distractor_pattern": "none",
+        "explanation": ""
+      },
+      "references_figure": false,
+      "references_formula": true,
+      "raw_text": "لتكن المجموعة الصبائية التالية: A=0.8/10+0.6/20+0.4/30+0.2/40",
+      "source": {
+        "document_id": "exam1",
+        "page": 3
+      },
+      "embedding_text": "لتكن المجموعة الصبائية التالية: | Topic: Fuzzy set notation | Concepts: Fuzzy set representation"
+    },
+    {
+      "question_id": "q_016_7fc3",
+      "question_type": "multiple_choice",
+      "question": "ما هو ناتج تطبيق: center of mass defuzzification",
+      "options": [
+        {
+          "label": "A",
+          "text": "10",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "15",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "20",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "25",
+          "is_correct": false
+        },
+        {
+          "label": "E",
+          "text": "30",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "topic": "Defuzzification methods",
+      "academic": {
+        "knowledge_points": [
+          "Center of mass defuzzification"
+        ],
+        "cognitive_level": "apply",
+        "difficulty": "medium",
+        "classification_confidence": 0.95
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "apply",
+          "calculate"
+        ],
+        "reasoning_steps": 3,
+        "distractor_pattern": "incorrect numerical results",
+        "explanation": ""
+      },
+      "references_figure": false,
+      "references_formula": true,
+      "raw_text": "ما هو ناتج تطبيق: center of mass defuzzification",
+      "source": {
+        "document_id": "exam1",
+        "page": 3
+      },
+      "embedding_text": "ما هو ناتج تطبيق: center of mass defuzzification | A: 10 | B: 15 | C: 20 | D: 25 | E: 30 | Topic: Defuzzification methods | Concepts: Center of mass defuzzification"
+    },
+    {
+      "question_id": "q_017_5b9b",
+      "question_type": "multiple_choice",
+      "question": "أي مما يلي ليس من عناصر الخوارزمية الجينية",
+      "options": [
+        {
+          "label": "A",
+          "text": "population",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "crossover",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "mutation",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "fitness function",
+          "is_correct": false
+        },
+        {
+          "label": "E",
+          "text": "كل ما سبق هو من عناصر الخوارزمية الجينية",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "E",
+      "topic": "Components of genetic algorithms",
+      "academic": {
+        "knowledge_points": [
+          "Genetic algorithm components"
+        ],
+        "cognitive_level": "remember",
+        "difficulty": "easy",
+        "classification_confidence": 0.95
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "identify",
+          "recognize"
+        ],
+        "reasoning_steps": 1,
+        "distractor_pattern": "partial components",
+        "explanation": ""
+      },
+      "references_figure": false,
+      "references_formula": false,
+      "raw_text": "أي مما يلي ليس من عناصر الخوارزمية الجينية",
+      "source": {
+        "document_id": "exam1",
+        "page": 3
+      },
+      "embedding_text": "أي مما يلي ليس من عناصر الخوارزمية الجينية | A: population | B: crossover | C: mutation | D: fitness function | E: كل ما سبق هو من عناصر الخوارزمية الجينية | Topic: Components of genetic algorithms | Concepts: Genetic algorithm components"
+    },
+    {
+      "question_id": "q_018_2770",
+      "question_type": "multiple_choice",
+      "question": "يعتمد المنطق التراجعي بشكل أساسي على:",
+      "options": [
+        {
+          "label": "A",
+          "text": "نظرية المجموعات الصبائية",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "نظرية الاحتمالات",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "نظرية المعلومات",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "يعتمد على كل ما سبق",
+          "is_correct": true
+        },
+        {
+          "label": "E",
+          "text": "يعتمد على كل ما سبق باستثناء",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "D",
+      "topic": "Fuzzy logic foundations",
+      "academic": {
+        "knowledge_points": [
+          "Fuzzy logic theory",
+          "Set theory",
+          "Probability theory",
+          "Information theory"
+        ],
+        "cognitive_level": "understand",
+        "difficulty": "medium",
+        "classification_confidence": 0.95
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "depend",
+          "relate"
+        ],
+        "reasoning_steps": 2,
+        "distractor_pattern": "partial theories",
+        "explanation": ""
+      },
+      "references_figure": false,
+      "references_formula": false,
+      "raw_text": "يعتمد المنطق التراجعي بشكل أساسي على:",
+      "source": {
+        "document_id": "exam1",
+        "page": 3
+      },
+      "embedding_text": "يعتمد المنطق التراجعي بشكل أساسي على: | A: نظرية المجموعات الصبائية | B: نظرية الاحتمالات | C: نظرية المعلومات | D: يعتمد على كل ما سبق | E: يعتمد على كل ما سبق باستثناء | Topic: Fuzzy logic foundations | Concepts: Fuzzy logic theory, Set theory, Probability theory, Information theory"
+    },
+    {
+      "question_id": "q_019_5a4f",
+      "question_type": "multiple_choice",
+      "question": "المجموعة الصبائية كل العناصر التي لها نسبة عضوية α أو صفر هي:",
+      "options": [
+        {
+          "label": "A",
+          "text": "مجموعة صبائية كل عناصرها صبائية كل عناصرها أمغر من α",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "مجموعة صبائية كل عناصرها صبائية كل عناصرها أقل من α",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "مجموعة صبائية كل عناصرها صبائية كل عناصرها أقل من أو تساوي α",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "مجموعة صبائية كل عناصرها صبائية كل عناصرها تساوي α",
+          "is_correct": false
+        },
+        {
+          "label": "E",
+          "text": "كل الإجابات السابقة خاطئة",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "E",
+      "topic": "Alpha-cut and fuzzy sets",
+      "academic": {
+        "knowledge_points": [
+          "Alpha-cut",
+          "Fuzzy set membership"
+        ],
+        "cognitive_level": "analyze",
+        "difficulty": "hard",
+        "classification_confidence": 0.9
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "identify",
+          "compare"
+        ],
+        "reasoning_steps": 3,
+        "distractor_pattern": "incorrect definitions",
+        "explanation": ""
+      },
+      "references_figure": false,
+      "references_formula": false,
+      "raw_text": "المجموعة الصبائية كل العناصر التي لها نسبة عضوية α أو صفر هي:",
+      "source": {
+        "document_id": "exam1",
+        "page": 3
+      },
+      "embedding_text": "المجموعة الصبائية كل العناصر التي لها نسبة عضوية α أو صفر هي: | A: مجموعة صبائية كل عناصرها صبائية كل عناصرها أمغر من α | B: مجموعة صبائية كل عناصرها صبائية كل عناصرها أقل من α | C: مجموعة صبائية كل عناصرها صبائية كل عناصرها أقل من أو تساوي α | D: مجموعة صبائية كل عناصرها صبائية كل عناصرها تساوي α | E: كل الإجابات السابقة خاطئة | Topic: Alpha-cut and fuzzy sets | Concepts: Alpha-cut, Fuzzy set membership"
+    },
+    {
+      "question_id": "q_020_2d65",
+      "question_type": "multiple_choice",
+      "question": "ما هو ارتبط بالمجموعة الصبائية التالية: A(x) = 0.2 - |x - 2| / 10 if x ∈ [0,4] else 0",
+      "options": [
+        {
+          "label": "A",
+          "text": "0",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "1",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "0.2",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "0.5",
+          "is_correct": false
+        },
+        {
+          "label": "E",
+          "text": "غير ذلك",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "E",
+      "topic": "Fuzzy set membership function",
+      "academic": {
+        "knowledge_points": [
+          "Membership function",
+          "Fuzzy set definition"
+        ],
+        "cognitive_level": "apply",
+        "difficulty": "hard",
+        "classification_confidence": 0.85
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "calculate",
+          "evaluate"
+        ],
+        "reasoning_steps": 4,
+        "distractor_pattern": "incorrect function values",
+        "explanation": ""
+      },
+      "references_figure": true,
+      "references_formula": true,
+      "raw_text": "ما هو ارتبط بالمجموعة الصبائية التالية: A(x) = 0.2 - |x - 2| / 10 if x ∈ [0,4] else 0",
+      "source": {
+        "document_id": "exam1",
+        "page": 3
+      },
+      "embedding_text": "ما هو ارتبط بالمجموعة الصبائية التالية: A(x) = 0.2 - |x - 2| / 10 if x ∈ [0,4] else 0 | A: 0 | B: 1 | C: 0.2 | D: 0.5 | E: غير ذلك | Topic: Fuzzy set membership function | Concepts: Membership function, Fuzzy set definition"
+    },
+    {
+      "question_id": "q_021_5028",
+      "question_type": "multiple_choice",
+      "question": "أي العبارات التالية صحيحة:",
+      "options": [
+        {
+          "label": "A",
+          "text": "نحصل على القيم بعملية ازالة الصبائية بعد استخدام الاستدلال الصبائي",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "لا يمكن استخدام الحاقق العادي بعد استخدام الاستدلال الصبائي",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "يؤخذ المنطق التراجعي المنطقي بعد القطع على الاستدلال الصبائي",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "الطرف اليساري للقاعدة",
+          "is_correct": false
+        },
+        {
+          "label": "E",
+          "text": "كل العبارات السابقة صحيحة",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "E",
+      "topic": "Fuzzy inference and defuzzification",
+      "academic": {
+        "knowledge_points": [
+          "Fuzzy inference system",
+          "Defuzzification",
+          "Modus ponens"
+        ],
+        "cognitive_level": "understand",
+        "difficulty": "medium",
+        "classification_confidence": 0.85
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "evaluate",
+          "apply"
+        ],
+        "reasoning_steps": 3,
+        "distractor_pattern": "incorrect statements",
+        "explanation": ""
+      },
+      "references_figure": false,
+      "references_formula": false,
+      "raw_text": "أي العبارات التالية صحيحة:",
+      "source": {
+        "document_id": "exam1",
+        "page": 3
+      },
+      "embedding_text": "أي العبارات التالية صحيحة: | A: نحصل على القيم بعملية ازالة الصبائية بعد استخدام الاستدلال الصبائي | B: لا يمكن استخدام الحاقق العادي بعد استخدام الاستدلال الصبائي | C: يؤخذ المنطق التراجعي المنطقي بعد القطع على الاستدلال الصبائي | D: الطرف اليساري للقاعدة | E: كل العبارات السابقة صحيحة | Topic: Fuzzy inference and defuzzification | Concepts: Fuzzy inference system, Defuzzification, Modus ponens"
+    },
+    {
+      "question_id": "q_022_d5a5",
+      "question_type": "multiple_choice",
+      "question": "من طرق الاختيار في الخوارزميات الجينية:",
+      "options": [
+        {
+          "label": "A",
+          "text": "دولاب الحظ",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "المسابقة",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "الطفرات",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "A و B فقط",
+          "is_correct": false
+        },
+        {
+          "label": "E",
+          "text": "A و B و C",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "E",
+      "topic": "Selection methods in genetic algorithms",
+      "academic": {
+        "knowledge_points": [
+          "Roulette wheel selection",
+          "Tournament selection",
+          "Mutation"
+        ],
+        "cognitive_level": "remember",
+        "difficulty": "easy",
+        "classification_confidence": 0.95
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "identify",
+          "recognize"
+        ],
+        "reasoning_steps": 1,
+        "distractor_pattern": "partial methods",
+        "explanation": ""
+      },
+      "references_figure": false,
+      "references_formula": false,
+      "raw_text": "من طرق الاختيار في الخوارزميات الجينية:",
+      "source": {
+        "document_id": "exam1",
+        "page": 3
+      },
+      "embedding_text": "من طرق الاختيار في الخوارزميات الجينية: | A: دولاب الحظ | B: المسابقة | C: الطفرات | D: A و B فقط | E: A و B و C | Topic: Selection methods in genetic algorithms | Concepts: Roulette wheel selection, Tournament selection, Mutation"
+    },
+    {
+      "question_id": "q_023_f0de",
+      "question_type": "multiple_choice",
+      "question": "لتكن لدينا المجموعة الثنائية الضبابية التي تدل على العبارة \"كمية الأمطار كبيرة\": R(x) = 0.1/200 + 0.4/300 + 0.6/400 + 0.8/500 + 1/600. وكن المجموعة الثنائية التي تدل على العبارة \"كمية المحصول كبير\": C(x) = 0.1/100 + 0.2/200 + 0.4/300 + 0.6/400 + 0.7/500 + 0.8/600 + 1/700. ما هي قيمة الحقيقة للعبارة \"إذا كانت كمية الأمطار كبيرة تكون كمية المحصول كبير\" إذا كانت كمية الأمطار هي 400؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "0",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "0.2",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "0.4",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "0.6",
+          "is_correct": false
+        },
+        {
+          "label": "E",
+          "text": "0.8",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "topic": "Fuzzy logic and implication operations",
+      "academic": {
+        "knowledge_points": [
+          "Fuzzy sets",
+          "Membership functions",
+          "Fuzzy implication"
+        ],
+        "cognitive_level": "apply",
+        "difficulty": "medium",
+        "classification_confidence": 0.95
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "calculate",
+          "determine"
+        ],
+        "reasoning_steps": 3,
+        "distractor_pattern": "incorrect membership values",
+        "explanation": ""
+      },
+      "references_figure": false,
+      "references_formula": true,
+      "raw_text": "R(x) and C(x) membership functions and implication operation",
+      "source": {
+        "document_id": "exam1",
+        "page": 4
+      },
+      "embedding_text": "لتكن لدينا المجموعة الثنائية الضبابية التي تدل على العبارة \"كمية الأمطار كبيرة\": R(x) = 0.1/200 + 0.4/300 + 0.6/400 + 0.8/500 + 1/600. وكن المجموعة الثنائية التي تدل على العبارة \"كمية المحصول كبير\": C(x) = 0.1/100 + 0.2/200 + 0.4/300 + 0.6/400 + 0.7/500 + 0.8/600 + 1/700. ما هي قيمة الحقيقة للعبارة \"إذا كانت كمية الأمطار كبيرة تكون كمية المحصول كبير\" إذا كانت كمية الأمطار هي 400؟ | A: 0 | B: 0.2 | C: 0.4 | D: 0.6 | E: 0.8 | Topic: Fuzzy logic and implication operations | Concepts: Fuzzy sets, Membership functions, Fuzzy implication"
+    },
+    {
+      "question_id": "q_024_929a",
+      "question_type": "multiple_choice",
+      "question": "إذا عرفنا المجموعة الثنائية الضبابية والتي تدل على درجة الحرارة مرتفعة: high(x) = {0 if x < 20, (x-20)/20 if x ∈ [20,40], 1 if x > 40}. ما هي قيمة الحقيقة للعبارة \"الحرارة مرتفعة\" عندما تكون درجة الحرارة 30؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "0",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "0.25",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "0.5",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "0.75",
+          "is_correct": false
+        },
+        {
+          "label": "E",
+          "text": "1",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "topic": "Fuzzy membership functions",
+      "academic": {
+        "knowledge_points": [
+          "Membership function evaluation",
+          "Fuzzy sets"
+        ],
+        "cognitive_level": "apply",
+        "difficulty": "easy",
+        "classification_confidence": 0.95
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "evaluate",
+          "calculate"
+        ],
+        "reasoning_steps": 2,
+        "distractor_pattern": "incorrect membership values",
+        "explanation": ""
+      },
+      "references_figure": false,
+      "references_formula": true,
+      "raw_text": "high(x) membership function",
+      "source": {
+        "document_id": "exam1",
+        "page": 4
+      },
+      "embedding_text": "إذا عرفنا المجموعة الثنائية الضبابية والتي تدل على درجة الحرارة مرتفعة: high(x) = {0 if x < 20, (x-20)/20 if x ∈ [20,40], 1 if x > 40}. ما هي قيمة الحقيقة للعبارة \"الحرارة مرتفعة\" عندما تكون درجة الحرارة 30؟ | A: 0 | B: 0.25 | C: 0.5 | D: 0.75 | E: 1 | Topic: Fuzzy membership functions | Concepts: Membership function evaluation, Fuzzy sets"
+    },
+    {
+      "question_id": "q_025_a601",
+      "question_type": "multiple_choice",
+      "question": "أي مما يلي ليس عددا ضبابيا؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "A(x) = 1 if x ∈ [2,4] else 0",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "A(x) = 1 if x > 2 else 0",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "A(x) = 0.5 - |x-1|/4 if x ∈ [0,2] else 0",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "A(x) = {3-|x|/2 if x ∈ [-3,-1] ∪ [1,3], 0 otherwise}",
+          "is_correct": true
+        },
+        {
+          "label": "E",
+          "text": "كل ما سبق ليس عدد ضبابي",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "topic": "Fuzzy numbers",
+      "academic": {
+        "knowledge_points": [
+          "Fuzzy number definition",
+          "Membership functions"
+        ],
+        "cognitive_level": "understand",
+        "difficulty": "medium",
+        "classification_confidence": 0.9
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "identify",
+          "classify"
+        ],
+        "reasoning_steps": 2,
+        "distractor_pattern": "membership function types",
+        "explanation": ""
+      },
+      "references_figure": false,
+      "references_formula": true,
+      "raw_text": "Fuzzy number definitions",
+      "source": {
+        "document_id": "exam1",
+        "page": 4
+      },
+      "embedding_text": "أي مما يلي ليس عددا ضبابيا؟ | A: A(x) = 1 if x ∈ [2,4] else 0 | B: A(x) = 1 if x > 2 else 0 | C: A(x) = 0.5 - |x-1|/4 if x ∈ [0,2] else 0 | D: A(x) = {3-|x|/2 if x ∈ [-3,-1] ∪ [1,3], 0 otherwise} | E: كل ما سبق ليس عدد ضبابي | Topic: Fuzzy numbers | Concepts: Fuzzy number definition, Membership functions"
+    },
+    {
+      "question_id": "q_026_3feb",
+      "question_type": "multiple_choice",
+      "question": "في حساب المجالات المغلقة ما هو ناتج ما يلي: [-1,1] + [4,6]",
+      "options": [
+        {
+          "label": "A",
+          "text": "[-4,6]",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "[-6,6]",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "[4,6]",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "[-6,4]",
+          "is_correct": false
+        },
+        {
+          "label": "E",
+          "text": "[1,6]",
+          "is_correct": true
+        }
+      ],
+      "correct_answer": "E",
+      "topic": "Closed interval arithmetic",
+      "academic": {
+        "knowledge_points": [
+          "Interval arithmetic",
+          "Set operations"
+        ],
+        "cognitive_level": "apply",
+        "difficulty": "easy",
+        "classification_confidence": 0.95
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "calculate",
+          "determine"
+        ],
+        "reasoning_steps": 2,
+        "distractor_pattern": "incorrect interval sums",
+        "explanation": ""
+      },
+      "references_figure": false,
+      "references_formula": false,
+      "raw_text": "Closed interval arithmetic",
+      "source": {
+        "document_id": "exam1",
+        "page": 4
+      },
+      "embedding_text": "في حساب المجالات المغلقة ما هو ناتج ما يلي: [-1,1] + [4,6] | A: [-4,6] | B: [-6,6] | C: [4,6] | D: [-6,4] | E: [1,6] | Topic: Closed interval arithmetic | Concepts: Interval arithmetic, Set operations"
+    },
+    {
+      "question_id": "q_027_9440",
+      "question_type": "multiple_choice",
+      "question": "أي العبارات التالية صحيحة؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "إن مجموعة العالم هي مجموعة discouse fuzzy set في المنطق التراجعي هي دائما مقطوعة.",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "يمكن أن نعد المجموعة الضبابية هي حالة خاصة من المجموعة العادية.",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "لا يمكن لعنصر أن ينتمي إلى المجموعة العادية crisp في نفس الوقت وينتمي إلى المجموعة الضبابية fuzzy.",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "يجب أن تكون مجموعة عالم fuzzy set of discourse محصورة في المنطق التراجعي محدود.",
+          "is_correct": false
+        },
+        {
+          "label": "E",
+          "text": "كل العبارات السابقة خاطئة.",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "topic": "Fuzzy sets and crisp sets",
+      "academic": {
+        "knowledge_points": [
+          "Fuzzy sets",
+          "Crisp sets",
+          "Set theory"
+        ],
+        "cognitive_level": "understand",
+        "difficulty": "medium",
+        "classification_confidence": 0.9
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "identify",
+          "evaluate"
+        ],
+        "reasoning_steps": 3,
+        "distractor_pattern": "misconceptions about fuzzy and crisp sets",
+        "explanation": ""
+      },
+      "references_figure": false,
+      "references_formula": false,
+      "raw_text": "Fuzzy and crisp sets definitions",
+      "source": {
+        "document_id": "exam1",
+        "page": 4
+      },
+      "embedding_text": "أي العبارات التالية صحيحة؟ | A: إن مجموعة العالم هي مجموعة discouse fuzzy set في المنطق التراجعي هي دائما مقطوعة. | B: يمكن أن نعد المجموعة الضبابية هي حالة خاصة من المجموعة العادية. | C: لا يمكن لعنصر أن ينتمي إلى المجموعة العادية crisp في نفس الوقت وينتمي إلى المجموعة الضبابية fuzzy. | D: يجب أن تكون مجموعة عالم fuzzy set of discourse محصورة في المنطق التراجعي محدود. | E: كل العبارات السابقة خاطئة. | Topic: Fuzzy sets and crisp sets | Concepts: Fuzzy sets, Crisp sets, Set theory"
+    },
+    {
+      "question_id": "q_028_444b",
+      "question_type": "multiple_choice",
+      "question": "لتكن المجموعة الثنائية الضبابية التالية: A = 0.2/-2 + 0.4/-1 + 0.6/0 + 0.8/1 + 0.6/2. عرف التابع f بأنه ناتج القيمة المطلقة: f(x) = |x|. ما هي قيمة f(A)؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.2/0 + 0.4/1 + 0.6/2",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "0.2/2 + 0.4/1 + 0.6/0",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "0.6/0 + 0.8/1 + 0.6/2",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "0.2/2 + 0.4/1 + 0.6/1",
+          "is_correct": false
+        },
+        {
+          "label": "E",
+          "text": "غير ذلك",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "B",
+      "topic": "Fuzzy set operations and absolute value function",
+      "academic": {
+        "knowledge_points": [
+          "Fuzzy set transformation",
+          "Function application on fuzzy sets"
+        ],
+        "cognitive_level": "apply",
+        "difficulty": "medium",
+        "classification_confidence": 0.95
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "transform",
+          "apply"
+        ],
+        "reasoning_steps": 3,
+        "distractor_pattern": "incorrect membership mapping",
+        "explanation": ""
+      },
+      "references_figure": false,
+      "references_formula": true,
+      "raw_text": "Fuzzy set and absolute value function",
+      "source": {
+        "document_id": "exam1",
+        "page": 4
+      },
+      "embedding_text": "لتكن المجموعة الثنائية الضبابية التالية: A = 0.2/-2 + 0.4/-1 + 0.6/0 + 0.8/1 + 0.6/2. عرف التابع f بأنه ناتج القيمة المطلقة: f(x) = |x|. ما هي قيمة f(A)؟ | A: 0.2/0 + 0.4/1 + 0.6/2 | B: 0.2/2 + 0.4/1 + 0.6/0 | C: 0.6/0 + 0.8/1 + 0.6/2 | D: 0.2/2 + 0.4/1 + 0.6/1 | E: غير ذلك | Topic: Fuzzy set operations and absolute value function | Concepts: Fuzzy set transformation, Function application on fuzzy sets"
+    },
+    {
+      "question_id": "q_029_a7ce",
+      "question_type": "multiple_choice",
+      "question": "لتكن لدينا المجموعة الثنائية الضبابية التالية: A = 0.1/2 + 0.6/3 + 0.3/4, B = 0.1/3 + 0.5/4 + 0.4/5. ما هو ناتج |A ∪ B| باستخدام العمليات القياسية؟",
+      "options": [
+        {
+          "label": "A",
+          "text": "0.7",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "1",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "1.4",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "text": "1.6",
+          "is_correct": false
+        },
+        {
+          "label": "E",
+          "text": "غير ذلك",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "C",
+      "topic": "Fuzzy set union and cardinality",
+      "academic": {
+        "knowledge_points": [
+          "Fuzzy set union",
+          "Cardinality of fuzzy sets"
+        ],
+        "cognitive_level": "apply",
+        "difficulty": "hard",
+        "classification_confidence": 0.9
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "calculate",
+          "determine"
+        ],
+        "reasoning_steps": 4,
+        "distractor_pattern": "incorrect union or cardinality calculations",
+        "explanation": ""
+      },
+      "references_figure": false,
+      "references_formula": true,
+      "raw_text": "Fuzzy set union and cardinality calculation",
+      "source": {
+        "document_id": "exam1",
+        "page": 4
+      },
+      "embedding_text": "لتكن لدينا المجموعة الثنائية الضبابية التالية: A = 0.1/2 + 0.6/3 + 0.3/4, B = 0.1/3 + 0.5/4 + 0.4/5. ما هو ناتج |A ∪ B| باستخدام العمليات القياسية؟ | A: 0.7 | B: 1 | C: 1.4 | D: 1.6 | E: غير ذلك | Topic: Fuzzy set union and cardinality | Concepts: Fuzzy set union, Cardinality of fuzzy sets"
+    },
+    {
+      "question_id": "q_030_8dab",
+      "question_type": "multiple_choice",
+      "question": "تتمة السؤال السابق إن قيمة S(A,B) هي: degree of subsethood",
+      "options": [
+        {
+          "label": "E",
+          "text": "غير ذلك",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "0.4",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "text": "1",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "text": "0.44",
+          "is_correct": false
+        },
+        {
+          "label": "A",
+          "text": "1.2",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "D",
+      "topic": "Degree of subsethood in fuzzy logic or set theory",
+      "academic": {
+        "knowledge_points": [
+          "degree of subsethood",
+          "fuzzy sets",
+          "subset relations"
+        ],
+        "cognitive_level": "apply",
+        "difficulty": "medium",
+        "classification_confidence": 0.95
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "calculate",
+          "determine"
+        ],
+        "reasoning_steps": 2,
+        "distractor_pattern": "numerical values close to each other",
+        "explanation": ""
+      },
+      "references_figure": false,
+      "references_formula": true,
+      "raw_text": "تتمة السؤال السابق إن قيمة S(A,B) هي: 0.4:D 1:C 0.44:B 1.2:A غير ذلك:E",
+      "source": {
+        "document_id": "exam1",
+        "page": 5
+      },
+      "embedding_text": "تتمة السؤال السابق إن قيمة S(A,B) هي: degree of subsethood | E: غير ذلك | D: 0.4 | C: 1 | B: 0.44 | A: 1.2 | Topic: Degree of subsethood in fuzzy logic or set theory | Concepts: degree of subsethood, fuzzy sets, subset relations"
+    },
+    {
+      "question_id": "q_031_ff1d",
+      "question_type": "multiple_choice",
+      "question": "حتى تكون عملية t-norm معزولة i مزودة ب dual t-conorm مع عملية لم يتم c يجب أن يتحقق:",
+      "options": [
+        {
+          "label": "A",
+          "text": "c(i(a,b)) = u(c(a),c(b))",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "text": "c(u(a,b)) = i(c(a),c(b))",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "text": "يجب أن تتحقق إما A أو B معا",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "text": "يجب أن تتحقق إما A أو B",
+          "is_correct": false
+        },
+        {
+          "label": "E",
+          "text": "إن أي عملية ممكن أن تكون مزودة مع أي عملية t-conorm بدون شروط",
+          "is_correct": false
+        }
+      ],
+      "correct_answer": "A",
+      "topic": "Properties of t-norms and t-conorms in fuzzy logic",
+      "academic": {
+        "knowledge_points": [
+          "t-norms",
+          "t-conorms",
+          "duality in fuzzy logic",
+          "fuzzy operations"
+        ],
+        "cognitive_level": "analyze",
+        "difficulty": "hard",
+        "classification_confidence": 0.9
+      },
+      "doctor_style": {
+        "action_verbs": [
+          "verify",
+          "ensure",
+          "satisfy"
+        ],
+        "reasoning_steps": 3,
+        "distractor_pattern": "logical combinations of conditions",
+        "explanation": ""
+      },
+      "references_figure": false,
+      "references_formula": true,
+      "raw_text": "حتى تكون عملية t-norm معزولة i مزودة ب dual t-conorm مع عملية لم يتم c يجب أن يتحقق: c(i(a,b)) = u(c(a),c(b)):A c(u(a,b)) = i(c(a),c(b)):B يجب أن تتحقق إما A أو B معا:C يجب أن تتحقق إما A أو B:D إن أي عملية ممكن أن تكون مزودة مع أي عملية t-conorm بدون شروط:E",
+      "source": {
+        "document_id": "exam1",
+        "page": 5
+      },
+      "embedding_text": "حتى تكون عملية t-norm معزولة i مزودة ب dual t-conorm مع عملية لم يتم c يجب أن يتحقق: | A: c(i(a,b)) = u(c(a),c(b)) | B: c(u(a,b)) = i(c(a),c(b)) | C: يجب أن تتحقق إما A أو B معا | D: يجب أن تتحقق إما A أو B | E: إن أي عملية ممكن أن تكون مزودة مع أي عملية t-conorm بدون شروط | Topic: Properties of t-norms and t-conorms in fuzzy logic | Concepts: t-norms, t-conorms, duality in fuzzy logic, fuzzy operations"
+    }
+  ]
+}

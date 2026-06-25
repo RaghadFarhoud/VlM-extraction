@@ -1,0 +1,78 @@
+{
+  "title": "Membership Functions",
+  "topic": "Fuzzy Logic",
+  "page_type": "mixed",
+  "summary": "The slide explains the concept of membership functions in fuzzy sets, which assign a degree of membership between 0 and 1 to elements. It includes various types of membership functions and their graphical representations.",
+  "key_concepts": [
+    "Fuzzy Set",
+    "Membership Function",
+    "Degree of Membership",
+    "Types of Membership Functions"
+  ],
+  "definitions": [
+    {
+      "term": "Fuzzy Set",
+      "definition": "A set that assigns a value between 0 and 1 to indicate the degree to which an element belongs to the set."
+    },
+    {
+      "term": "Membership Function",
+      "definition": "A function that defines the degree of membership of an element in a fuzzy set."
+    }
+  ],
+  "formulas": [],
+  "diagrams": [
+    {
+      "type": "Graphs of Membership Functions",
+      "description": "Six different types of membership functions are shown: Singleton, Gaussian, Generalized Bell, Sigmoidal, Triangular, and Trapezoidal."
+    }
+  ],
+  "exam_points": [
+    "Understanding the concept of fuzzy sets and membership functions.",
+    "Identifying and describing different types of membership functions.",
+    "Recognizing the graphical representation of membership functions."
+  ],
+  "flashcards": [
+    {
+      "front": "What is a fuzzy set?",
+      "back": "A fuzzy set assigns a value between 0 and 1 to show how much an element belongs to the set."
+    },
+    {
+      "front": "What is a membership function?",
+      "back": "A membership function defines the degree of membership of an element in a fuzzy set."
+    },
+    {
+      "front": "Name three types of membership functions shown in the slide.",
+      "back": "Triangular, Trapezoidal, Gaussian."
+    }
+  ],
+  "mcq_candidates": [
+    {
+      "question": "Which of the following is NOT a type of membership function shown in the slide?",
+      "answer": "Exponential"
+    },
+    {
+      "question": "What does a membership function value of 1 indicate?",
+      "answer": "Full membership of the element in the fuzzy set."
+    },
+    {
+      "question": "Which membership function has a bell-shaped curve?",
+      "answer": "Gaussian"
+    }
+  ],
+  "keywords": [
+    "Fuzzy Set",
+    "Membership Function",
+    "Degree of Membership",
+    "Singleton",
+    "Gaussian",
+    "Generalized Bell",
+    "Sigmoidal",
+    "Triangular",
+    "Trapezoidal",
+    "Membership Value"
+  ],
+  "raw_text": "Membership Functions\n\n• A fuzzy set assigns a value (0 to 1) to show how much an element belongs.\n• Membership function defines this degree (e.g., triangular, trapezoidal, Gaussian).",
+  "embedding_text": "This slide covers the concept of membership functions in fuzzy logic, illustrating how fuzzy sets use values between 0 and 1 to indicate the degree of membership for elements. It highlights various membership function types such as Singleton, Gaussian, Generalized Bell, Sigmoidal, Triangular, and Trapezoidal, each represented graphically. Understanding these functions is crucial for grasping how fuzzy logic systems handle uncertainty and partial truth.",
+  "page": 10,
+  "image": "output\\lecture8_20260619_221759\\pages\\page_10.png"
+}

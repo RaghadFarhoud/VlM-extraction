@@ -1,0 +1,63 @@
+{
+  "title": "What is Fuzzy Logic?",
+  "topic": "Fuzzy Logic",
+  "page_type": "definition",
+  "summary": "The slide introduces the concept of fuzzy logic, explaining that it is a form of logic that handles approximate reasoning rather than fixed and exact values. It contrasts fuzzy logic with classical binary logic, highlighting that fuzzy logic allows for intermediate values between true and false. The slide also mentions the practical applications of fuzzy logic in systems that do not rely on precise binary logic, such as control systems and decision-making processes.",
+  "key_concepts": [
+    "Approximate reasoning",
+    "Intermediate values",
+    "Fuzzy logic",
+    "Classical binary logic",
+    "True/False logic"
+  ],
+  "definitions": [
+    {
+      "term": "Fuzzy Logic",
+      "definition": "A form of logic that deals with reasoning that is approximate rather than fixed and exact."
+    },
+    {
+      "term": "Classical Binary Logic",
+      "definition": "A logic system that only allows true or false values."
+    }
+  ],
+  "formulas": [],
+  "diagrams": [],
+  "exam_points": [
+    "Understanding the difference between fuzzy logic and classical binary logic",
+    "Recognizing the role of fuzzy logic in handling approximate reasoning",
+    "Identifying practical applications of fuzzy logic"
+  ],
+  "flashcards": [
+    {
+      "front": "What is fuzzy logic?",
+      "back": "A form of logic that deals with reasoning that is approximate rather than fixed and exact."
+    },
+    {
+      "front": "How does fuzzy logic differ from classical binary logic?",
+      "back": "Fuzzy logic allows intermediate values, unlike classical binary logic which only allows true or false."
+    }
+  ],
+  "mcq_candidates": [
+    {
+      "question": "Which of the following is a characteristic of fuzzy logic?",
+      "answer": "It deals with approximate reasoning and allows intermediate values."
+    },
+    {
+      "question": "What type of logic does fuzzy logic replace in systems that require handling imprecise data?",
+      "answer": "Classical binary logic."
+    }
+  ],
+  "keywords": [
+    "Fuzzy Logic",
+    "Approximate Reasoning",
+    "Intermediate Values",
+    "Classical Binary Logic",
+    "True/False",
+    "Control Systems",
+    "Decision-Making"
+  ],
+  "raw_text": "What is Fuzzy Logic?\n\n- A form of logic that deals with reasoning that is approximate rather than fixed and exact.\n- Unlike classical binary logic (true/false), fuzzy logic allows intermediate values.\n\n- نوع من المنطق يتعامل مع الاستدلال التقريبي بدلاً من الاستدلال الثابت والدقيق.\n- على عكس المنطق الثنائي التقليدي (صواب/خطأ)، يسمح المنطق الضبابي بقيم وسيطة.",
+  "embedding_text": "Fuzzy logic is a specialized field of logic that focuses on approximate reasoning, allowing for intermediate values between true and false, unlike classical binary logic. This form of logic is particularly useful in systems that require handling imprecise data, such as control systems and decision-making processes. It deals with reasoning that is not strictly fixed or exact, making it suitable for applications where human-like reasoning is needed.",
+  "page": 2,
+  "image": "output\\lecture8_20260619_221759\\pages\\page_2.png"
+}

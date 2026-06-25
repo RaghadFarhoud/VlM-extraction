@@ -1,0 +1,98 @@
+{
+  "title": "Fuzzy Sets",
+  "topic": "Fuzzy Logic and Membership Functions",
+  "page_type": "mixed",
+  "summary": "The slide introduces the concept of fuzzy sets, explaining how they assign a degree of membership between 0 and 1 to elements. It also covers the types of membership functions and provides visual representations of discrete and continuous universes. The slide includes mathematical notations for fuzzy sets in both continuous and discrete cases.",
+  "key_concepts": [
+    "Fuzzy Sets",
+    "Membership Function",
+    "Degree of Membership",
+    "Discrete Universe",
+    "Continuous Universe",
+    "Triangular, Trapezoidal, Gaussian Membership Functions"
+  ],
+  "definitions": [
+    {
+      "term": "Fuzzy Set",
+      "definition": "A set that assigns a value between 0 and 1 to indicate the degree to which an element belongs to the set."
+    },
+    {
+      "term": "Membership Function",
+      "definition": "A function that defines the degree of membership of an element in a fuzzy set, such as triangular, trapezoidal, or Gaussian functions."
+    }
+  ],
+  "formulas": [
+    {
+      "type": "Continuous Fuzzy Set",
+      "formula": "F = ∫ μ_F(x) / x"
+    },
+    {
+      "type": "Discrete Fuzzy Set",
+      "formula": "F = Σ μ_F(x) / x"
+    }
+  ],
+  "diagrams": [
+    {
+      "type": "Bar Chart",
+      "description": "Represents a discrete universe membership function for the number of children."
+    },
+    {
+      "type": "Line Graph",
+      "description": "Represents a continuous universe membership function for age."
+    }
+  ],
+  "exam_points": [
+    "Understanding the concept of fuzzy sets and their use in representing partial membership.",
+    "Recognizing different types of membership functions and their graphical representations.",
+    "Differentiating between discrete and continuous fuzzy sets.",
+    "Applying the formulas for continuous and discrete fuzzy sets."
+  ],
+  "flashcards": [
+    {
+      "front": "What is a fuzzy set?",
+      "back": "A fuzzy set assigns a value between 0 and 1 to show how much an element belongs to the set."
+    },
+    {
+      "front": "What is a membership function?",
+      "back": "A function that defines the degree of membership of an element in a fuzzy set, such as triangular, trapezoidal, or Gaussian."
+    },
+    {
+      "front": "What is the formula for a continuous fuzzy set?",
+      "back": "F = ∫ μ_F(x) / x"
+    },
+    {
+      "front": "What is the formula for a discrete fuzzy set?",
+      "back": "F = Σ μ_F(x) / x"
+    }
+  ],
+  "mcq_candidates": [
+    {
+      "question": "Which of the following is a type of membership function?",
+      "answer": "Triangular"
+    },
+    {
+      "question": "What does a fuzzy set assign to elements?",
+      "answer": "A value between 0 and 1"
+    },
+    {
+      "question": "Which graph represents a continuous universe?",
+      "answer": "The line graph for age"
+    }
+  ],
+  "keywords": [
+    "Fuzzy Sets",
+    "Membership Function",
+    "Degree of Membership",
+    "Discrete Universe",
+    "Continuous Universe",
+    "Triangular Membership Function",
+    "Trapezoidal Membership Function",
+    "Gaussian Membership Function",
+    "Membership Grade",
+    "Fuzzy Set Notation"
+  ],
+  "raw_text": "- A fuzzy set assigns a value (0 to 1) to show how much an element belongs.\n- Membership function defines this degree (e.g., triangular, trapezoidal, Gaussian).",
+  "embedding_text": "The slide on fuzzy sets explains that fuzzy sets use values between 0 and 1 to indicate the degree of membership of elements. It highlights the role of membership functions, such as triangular, trapezoidal, and Gaussian, in defining these degrees. The slide includes visual examples of discrete and continuous universes, showing how membership grades vary for different elements. Mathematical notations for continuous and discrete fuzzy sets are provided, emphasizing the integral and summation formulas respectively. Key concepts include understanding the nature of fuzzy sets, types of membership functions, and their graphical representations.",
+  "page": 8,
+  "image": "output\\lecture8_20260619_221759\\pages\\page_8.png"
+}

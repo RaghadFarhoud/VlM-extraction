@@ -1,0 +1,148 @@
+{
+  "document_ids": [
+    "all_exams"
+  ],
+  "total_questions_analyzed": 31,
+  "question_type_distribution": {
+    "multiple_choice": 30,
+    "fill_blank": 1
+  },
+  "cognitive_level_distribution": {
+    "apply": 14,
+    "analyze": 5,
+    "understand": 9,
+    "remember": 3
+  },
+  "difficulty_distribution": {
+    "medium": 17,
+    "hard": 9,
+    "easy": 5
+  },
+  "top_action_verbs": [
+    "calculate",
+    "determine",
+    "identify",
+    "evaluate",
+    "apply",
+    "choose",
+    "تقدير",
+    "تكون",
+    "يمكن",
+    "recognize"
+  ],
+  "most_tested_topics": [
+    "Fuzzy sets",
+    "compositional rule of inference",
+    "fuzzy pseudopartition",
+    "Alpha-cut",
+    "Mutation",
+    "Set theory",
+    "Membership functions",
+    "Fuzzy sets and extension principle",
+    "Extension principle in fuzzy sets",
+    "Membership function operations"
+  ],
+  "distractor_patterns": [
+    {
+      "pattern": "مجموعة خالية أو غير صالحة",
+      "examples": [
+        "Q10 (C)",
+        "Q25 (D)"
+      ]
+    },
+    {
+      "pattern": "إجابات متطرفة (0 أو 1)",
+      "examples": [
+        "Q1 (A/E)",
+        "Q2 (E)",
+        "Q20 (E)"
+      ]
+    },
+    {
+      "pattern": "إجابات رياضية غير دقيقة",
+      "examples": [
+        "Q5 (A/C)",
+        "Q29 (A/B)"
+      ]
+    },
+    {
+      "pattern": "إجابات متعلقة بالتركيب الصبابي",
+      "examples": [
+        "Q19 (A/B/C/D)",
+        "Q21 (A/B/C/D)"
+      ]
+    },
+    {
+      "pattern": "إجابات متعلقة بالعمليات الصبابية",
+      "examples": [
+        "Q28 (A/C/D)",
+        "Q30 (A/B/C)"
+      ]
+    }
+  ],
+  "language_style": "مختلط (Arabic/English) مع لغة رسمية ورياضية عالية",
+  "avg_reasoning_steps": 3.5,
+  "style_summary": "الاستاذ يفضل أسئلة متعددة الخيارات مع تركيز على التطبيق والتحليل. يفضل استخدام لغة رسمية ومختلطة بين العربية والإنجليزية. يركز على المجموعات الصبابية والعمليات عليها، مع تركيز على الاستدلال الصبابي والرياضيات. يفضل استخدام إجابات مضللة متعلقة بالعمليات الصبابية والمجموعات الخالية أو غير الصالحة. توزيع الصعوبة متوازن مع ميل إلى الأسئلة المتوسطة والصعبة.",
+  "question_structure_patterns": [
+    {
+      "pattern": "سؤال مع مجموعة صبابية معطاة وطلب حساب قيمة أو تطبيق عملية",
+      "examples": [
+        "Q1",
+        "Q3",
+        "Q5",
+        "Q23",
+        "Q24"
+      ]
+    },
+    {
+      "pattern": "سؤال يتطلب اختيار العبارة الخاطئة أو الصحيحة",
+      "examples": [
+        "Q2",
+        "Q10",
+        "Q11",
+        "Q19",
+        "Q21"
+      ]
+    },
+    {
+      "pattern": "سؤال يتطلب تطبيق مفهوم رياضي على مجموعة صبابية",
+      "examples": [
+        "Q4",
+        "Q8",
+        "Q12",
+        "Q16",
+        "Q26"
+      ]
+    },
+    {
+      "pattern": "سؤال يتطلب تحليل أو مقارنة بين مجموعات صبابية",
+      "examples": [
+        "Q7",
+        "Q9",
+        "Q13",
+        "Q29",
+        "Q30"
+      ]
+    },
+    {
+      "pattern": "سؤال يتطلب تحديد مفهوم أو تعريف رياضي",
+      "examples": [
+        "Q14",
+        "Q17",
+        "Q18",
+        "Q22",
+        "Q27"
+      ]
+    },
+    {
+      "pattern": "سؤال يتطلب تطبيق مفهوم من المنطق التراجعي أو الخوارزميات الجينية",
+      "examples": [
+        "Q6",
+        "Q14",
+        "Q17",
+        "Q18",
+        "Q22"
+      ]
+    }
+  ]
+}

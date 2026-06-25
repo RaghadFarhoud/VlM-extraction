@@ -1,0 +1,105 @@
+{
+  "title": "Fuzzy Logic vs. Probability",
+  "topic": "Comparison of Fuzzy Logic and Probability Theory",
+  "page_type": "comparison",
+  "summary": "The slide compares fuzzy logic and probability theory, highlighting their distinct focuses on describing degrees of truth or membership versus likelihood of events. It also categorizes their applications under uncertainty and vagueness, respectively, and lists related theories under each category.",
+  "key_concepts": [
+    "Probability",
+    "Fuzzy Logic",
+    "Uncertainty",
+    "Vagueness",
+    "Imperfection",
+    "Degree of Truth",
+    "Membership",
+    "Gradual Belonging",
+    "Probability Theory",
+    "Possibility Theory",
+    "Dempster-Shafer Theory",
+    "Fuzzy Set Theory"
+  ],
+  "definitions": [
+    {
+      "term": "Probability",
+      "definition": "Describes the likelihood of events."
+    },
+    {
+      "term": "Fuzzy Logic",
+      "definition": "Describes the degree of truth or membership."
+    },
+    {
+      "term": "Imperfection",
+      "definition": "An overarching category that includes both uncertainty and vagueness."
+    },
+    {
+      "term": "Uncertainty",
+      "definition": "Related to Probability Theory, Possibility Theory, and Dempster-Shafer Theory."
+    },
+    {
+      "term": "Vagueness",
+      "definition": "Related to Fuzzy Set Theory and Fuzzy Logic."
+    }
+  ],
+  "formulas": [],
+  "diagrams": [
+    {
+      "type": "Hierarchical Diagram",
+      "description": "A diagram showing 'Imperfection' branching into 'Uncertainty' and 'Vagueness'. 'Uncertainty' includes Probability Theory, Possibility Theory, and Dempster-Shafer. 'Vagueness' includes Fuzzy Set Theory and Fuzzy Logic."
+    }
+  ],
+  "exam_points": [
+    "Understanding the difference between fuzzy logic and probability theory.",
+    "Recognizing the theories associated with uncertainty and vagueness.",
+    "Explaining the concept of gradual belonging in fuzzy logic.",
+    "Distinguishing between likelihood and degree of truth."
+  ],
+  "flashcards": [
+    {
+      "front": "What does Probability describe?",
+      "back": "The likelihood of events."
+    },
+    {
+      "front": "What does Fuzzy Logic describe?",
+      "back": "The degree of truth or membership."
+    },
+    {
+      "front": "What is the difference between uncertainty and vagueness?",
+      "back": "Uncertainty relates to the likelihood of events (Probability Theory, Possibility Theory, Dempster-Shafer), while vagueness relates to gradual belonging (Fuzzy Set Theory, Fuzzy Logic)."
+    }
+  ],
+  "mcq_candidates": [
+    {
+      "question": "Which theory deals with the likelihood of events?",
+      "answer": "Probability Theory"
+    },
+    {
+      "question": "Which of the following is NOT related to uncertainty?",
+      "answer": "Fuzzy Set Theory"
+    },
+    {
+      "question": "What does fuzzy logic focus on?",
+      "answer": "Degree of truth or membership."
+    },
+    {
+      "question": "Which category does Fuzzy Logic fall under?",
+      "answer": "Vagueness"
+    }
+  ],
+  "keywords": [
+    "Fuzzy Logic",
+    "Probability",
+    "Likelihood",
+    "Degree of Truth",
+    "Membership",
+    "Imperfection",
+    "Uncertainty",
+    "Vagueness",
+    "Probability Theory",
+    "Possibility Theory",
+    "Dempster-Shafer",
+    "Fuzzy Set Theory"
+  ],
+  "raw_text": "- Probability: Describes likelihood of events.\n- Fuzzy Logic: Describes degree of truth or membership.\n- Fuzzy is not about chance, but about gradual belonging.\n\nImperfection\n├── Uncertainty\n│   ├── Probability Theory\n│   ├── Possibility Theory\n│   └── Dempster-Shafer\n└── Vagueness\n    ├── Fuzzy Set Theory\n    └── Fuzzy Logic",
+  "embedding_text": "The slide provides a comparison between fuzzy logic and probability theory, emphasizing that probability describes the likelihood of events, while fuzzy logic describes the degree of truth or membership. It highlights that fuzzy logic is concerned with gradual belonging rather than chance. The slide categorizes theories under two main types of imperfection: uncertainty, which includes probability theory, possibility theory, and Dempster-Shafer theory, and vagueness, which includes fuzzy set theory and fuzzy logic. This comparison is useful for understanding how different mathematical frameworks address uncertainty and vagueness in data and decision-making processes.",
+  "page": 5,
+  "image": "output\\lecture8_20260619_221759\\pages\\page_5.png"
+}

@@ -1,0 +1,290 @@
+{
+  "document_id": "lecture8",
+  "lecture_title": "lecture8",
+  "total_pages": 10,
+  "pages": [
+    {
+      "page": 1,
+      "topic": "Introduction to Fuzzy Logic",
+      "page_type": "general",
+      "cleaned_text": "Introduction to Fuzzy Logic",
+      "definitions": [],
+      "formulas": [],
+      "lists": [],
+      "keywords": [
+        "introduction",
+        "fuzzy",
+        "logic"
+      ]
+    },
+    {
+      "page": 2,
+      "topic": "General Content",
+      "page_type": "formula",
+      "cleaned_text": "What is Fuzzy Logic? - A form of logic that deals with reasoning that is approximate rather than fixed and exact. - Unlike classical binary logic (true/false), fuzzy logic allows intermediate values. - نوع من المنطق يتعامل مع الاستدلال التقريبي بدلاً من الاستدلال الثابت والدقيق. - على عكس المنطق الثنائي التقليدي (صواب/خطأ)، يسمح المنطق الضبابي بقيم وسيطة.",
+      "definitions": [
+        {
+          "concept": "What",
+          "definition": "Fuzzy Logic? - A form of logic that deals with reasoning that is approximate rather than fixed and exact. - Unlike classical binary logic (true/false), fuzzy logic allows intermediate values. - نوع من المنطق يتعامل مع الاستدلال التقريبي بدلاً من الاستدلال الثابت والدقيق. - على عكس المنطق الثنائي التقليدي (صواب/خطأ)، يسمح المنطق الضبابي بقيم وسيطة."
+        }
+      ],
+      "formulas": [
+        "What is Fuzzy Logic? - A form of logic that deals with reasoning that is approximate rather than fixed and exact. - Unlike classical binary logic (true/false), fuzzy logic allows intermediate values. - نوع من المنطق يتعامل مع الاستدلال التقريبي بدلاً من الاستدلال الثابت والدقيق. - على عكس المنطق الثنائي التقليدي (صواب/خطأ)، يسمح المنطق الضبابي بقيم وسيطة."
+      ],
+      "lists": [],
+      "keywords": [
+        "logic",
+        "المنطق",
+        "fuzzy",
+        "that",
+        "الاستدلال",
+        "what",
+        "form",
+        "deals",
+        "with",
+        "reasoning",
+        "approximate",
+        "rather",
+        "than",
+        "fixed",
+        "exact"
+      ]
+    },
+    {
+      "page": 3,
+      "topic": "General Content",
+      "page_type": "formula",
+      "cleaned_text": "Why Do We Need Fuzzy Logic? - Real-world problems often involve uncertainty and imprecision. (عدم اليقين و عدم الدقة) - Fuzzy logic models human-like reasoning and handles vague or imprecise information (معلومات غامضة أو غير دقيقة) ![Diagram] Is it hot water? - Boolean Logic - Yes/1 - No/0 - Fuzzy Logic - Very much/0.9 - Little/0.25 - Very less/0.1",
+      "definitions": [
+        {
+          "concept": "Why Do We Need Fuzzy Logic? - Real-world problems often involve uncertainty and imprecision. (عدم اليقين و عدم الدقة) - Fuzzy logic models human-like reasoning and handles vague or imprecise information (معلومات غامضة أو غير دقيقة) ![Diagram]",
+          "definition": "it hot water? - Boolean Logic - Yes/1 - No/0 - Fuzzy Logic - Very much/0.9 - Little/0.25 - Very less/0.1"
+        }
+      ],
+      "formulas": [
+        "Why Do We Need Fuzzy Logic? - Real-world problems often involve uncertainty and imprecision. (عدم اليقين و عدم الدقة) - Fuzzy logic models human-like reasoning and handles vague or imprecise information (معلومات غامضة أو غير دقيقة) ![Diagram] Is it hot water? - Boolean Logic - Yes/1 - No/0 - Fuzzy Logic - Very much/0.9 - Little/0.25 - Very less/0.1"
+      ],
+      "lists": [],
+      "keywords": [
+        "logic",
+        "fuzzy",
+        "very",
+        "need",
+        "real",
+        "world",
+        "problems",
+        "often",
+        "involve",
+        "uncertainty",
+        "imprecision",
+        "اليقين",
+        "الدقة",
+        "models",
+        "human"
+      ]
+    },
+    {
+      "page": 4,
+      "topic": "General Content",
+      "page_type": "formula",
+      "cleaned_text": "Fuzzy Logic vs. Crisp Logic - Crisp Logic: Binary decisions (0 or 1). - Fuzzy Logic: Degree of truth (e.g., 0.7, 0.3). - Fuzzy allows more flexibility and smooth transitions between values.",
+      "definitions": [],
+      "formulas": [
+        "Fuzzy Logic vs. Crisp Logic - Crisp Logic: Binary decisions (0 or 1). - Fuzzy Logic: Degree of truth (e.g., 0.7, 0.3). - Fuzzy allows more flexibility and smooth transitions between values."
+      ],
+      "lists": [],
+      "keywords": [
+        "logic",
+        "fuzzy",
+        "crisp",
+        "binary",
+        "decisions",
+        "degree",
+        "truth",
+        "allows",
+        "more",
+        "flexibility",
+        "smooth",
+        "transitions",
+        "between",
+        "values"
+      ]
+    },
+    {
+      "page": 5,
+      "topic": "General Content",
+      "page_type": "definition",
+      "cleaned_text": "Fuzzy Logic vs. Probability - Probability: Describes likelihood of events. - Fuzzy Logic: Describes degree of truth or membership. - Fuzzy is not about chance, but about gradual belonging. Imperfection ├── Uncertainty │ ├── Probability Theory │ ├── Possibility Theory │ └── Dempster-Shafer └── Vagueness ├── Fuzzy Set Theory └── Fuzzy Logic",
+      "definitions": [
+        {
+          "concept": "Fuzzy Logic vs. Probability - Probability: Describes likelihood of events. - Fuzzy Logic: Describes degree of truth or membership. - Fuzzy",
+          "definition": "not about chance, but about gradual belonging. Imperfection ├── Uncertainty │ ├── Probability Theory │ ├── Possibility Theory │ └── Dempster-Shafer └── Vagueness ├── Fuzzy Set Theory └── Fuzzy Logic"
+        }
+      ],
+      "formulas": [],
+      "lists": [],
+      "keywords": [
+        "fuzzy",
+        "logic",
+        "probability",
+        "theory",
+        "describes",
+        "about",
+        "likelihood",
+        "events",
+        "degree",
+        "truth",
+        "membership",
+        "chance",
+        "gradual",
+        "belonging",
+        "imperfection"
+      ]
+    },
+    {
+      "page": 6,
+      "topic": "General Content",
+      "page_type": "formula",
+      "cleaned_text": "Fuzzy Logic vs. Probability - For example, saying \"It will rain tomorrow with 70% probability\" (probability) is different from saying \"The weather is 70% humid\" (fuzziness). | Concept | Probability | Fuzzy Logic | |---------------|---------------------------------|---------------------------------| | **Focus** | Chance of occurrence | Degree of truth | | **Interpretation** | Statistical | Linguistic | | **Application** | Risk analysis | Approximate reasoning |",
+      "definitions": [
+        {
+          "concept": "Fuzzy Logic vs. Probability - For example, saying \"It will rain tomorrow with 70% probability\" (probability)",
+          "definition": "different from saying \"The weather is 70% humid\" (fuzziness). | Concept | Probability | Fuzzy Logic | |---------------|---------------------------------|---------------------------------| | **Focus** | Chance of occurrence | Degree of truth | | **Interpretation** | Statistical | Linguistic | | **Application** | Risk analysis | Approximate reasoning |"
+        }
+      ],
+      "formulas": [
+        "Fuzzy Logic vs. Probability - For example, saying \"It will rain tomorrow with 70% probability\" (probability) is different from saying \"The weather is 70% humid\" (fuzziness). | Concept | Probability | Fuzzy Logic | |---------------|---------------------------------|---------------------------------| | **Focus** | Chance of occurrence | Degree of truth | | **Interpretation** | Statistical | Linguistic | | **Application** | Risk analysis | Approximate reasoning |"
+      ],
+      "lists": [],
+      "keywords": [
+        "probability",
+        "fuzzy",
+        "logic",
+        "saying",
+        "example",
+        "will",
+        "rain",
+        "tomorrow",
+        "with",
+        "different",
+        "from",
+        "weather",
+        "humid",
+        "fuzziness",
+        "concept"
+      ]
+    },
+    {
+      "page": 7,
+      "topic": "General Content",
+      "page_type": "formula",
+      "cleaned_text": "Applications of Fuzzy Logic - Smart appliances (e.g., washing machines, air conditioners). - Automotive systems (e.g., ABS braking). - Control systems, robotics, decision-making tools.",
+      "definitions": [],
+      "formulas": [
+        "Applications of Fuzzy Logic - Smart appliances (e.g., washing machines, air conditioners). - Automotive systems (e.g., ABS braking). - Control systems, robotics, decision-making tools."
+      ],
+      "lists": [],
+      "keywords": [
+        "systems",
+        "applications",
+        "fuzzy",
+        "logic",
+        "smart",
+        "appliances",
+        "washing",
+        "machines",
+        "conditioners",
+        "automotive",
+        "braking",
+        "control",
+        "robotics",
+        "decision",
+        "making"
+      ]
+    },
+    {
+      "page": 8,
+      "topic": "General Content",
+      "page_type": "formula",
+      "cleaned_text": "# Fuzzy Sets - A fuzzy set assigns a value (0 to 1) to show how much an element belongs. - Membership function defines this degree (e.g., triangular, trapezoidal, Gaussian). --- **Discrete Universe** ![Graph] **Continuous Universe** ![Graph] --- ### Fuzzy Set Notation **Continuous** F = ∫ μ_F(x) / x **Discrete** F = Σ μ_F(x) / x",
+      "definitions": [],
+      "formulas": [
+        "# Fuzzy Sets - A fuzzy set assigns a value (0 to 1) to show how much an element belongs. - Membership function defines this degree (e.g., triangular, trapezoidal, Gaussian). --- **Discrete Universe** ![Graph] **Continuous Universe** ![Graph] --- ### Fuzzy Set Notation **Continuous** F = ∫ μ_F(x) / x **Discrete** F = Σ μ_F(x) / x"
+      ],
+      "lists": [],
+      "keywords": [
+        "fuzzy",
+        "discrete",
+        "universe",
+        "graph",
+        "continuous",
+        "sets",
+        "assigns",
+        "value",
+        "show",
+        "much",
+        "element",
+        "belongs",
+        "membership",
+        "function",
+        "defines"
+      ]
+    },
+    {
+      "page": 9,
+      "topic": "General Content",
+      "page_type": "formula",
+      "cleaned_text": "Discrete vs. Continuous Systems - Discrete Systems: Defined at separate values (e.g., integers). - Continuous Systems: Defined over a continuous range. - Fuzzy logic can be applied to both types, but behaves differently based on the system.",
+      "definitions": [],
+      "formulas": [
+        "Discrete vs. Continuous Systems - Discrete Systems: Defined at separate values (e.g., integers). - Continuous Systems: Defined over a continuous range. - Fuzzy logic can be applied to both types, but behaves differently based on the system."
+      ],
+      "lists": [],
+      "keywords": [
+        "continuous",
+        "systems",
+        "discrete",
+        "defined",
+        "separate",
+        "values",
+        "integers",
+        "over",
+        "range",
+        "fuzzy",
+        "logic",
+        "applied",
+        "both",
+        "types",
+        "behaves"
+      ]
+    },
+    {
+      "page": 10,
+      "topic": "General Content",
+      "page_type": "formula",
+      "cleaned_text": "# Membership Functions - A fuzzy set assigns a value (0 to 1) to show how much an element belongs. - Membership function defines this degree (e.g., triangular, trapezoidal, Gaussian). (a) Singleton (b) Gaussian (c) Generalized bell (d) Sigmoidal (e) Triangular (f) Trapezoidal",
+      "definitions": [],
+      "formulas": [
+        "# Membership Functions - A fuzzy set assigns a value (0 to 1) to show how much an element belongs. - Membership function defines this degree (e.g., triangular, trapezoidal, Gaussian). (a) Singleton (b) Gaussian (c) Generalized bell (d) Sigmoidal (e) Triangular (f) Trapezoidal"
+      ],
+      "lists": [],
+      "keywords": [
+        "membership",
+        "triangular",
+        "trapezoidal",
+        "gaussian",
+        "functions",
+        "fuzzy",
+        "assigns",
+        "value",
+        "show",
+        "much",
+        "element",
+        "belongs",
+        "function",
+        "defines",
+        "this"
+      ]
+    }
+  ]
+}

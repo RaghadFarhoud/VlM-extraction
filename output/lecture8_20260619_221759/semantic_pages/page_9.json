@@ -1,0 +1,67 @@
+{
+  "title": "Discrete vs. Continuous Systems",
+  "topic": "Systems Theory and Fuzzy Logic",
+  "page_type": "comparison",
+  "summary": "The slide compares discrete and continuous systems, highlighting their definitions and the application of fuzzy logic in both contexts.",
+  "key_concepts": [
+    "Discrete Systems",
+    "Continuous Systems",
+    "Fuzzy Logic"
+  ],
+  "definitions": [
+    {
+      "term": "Discrete Systems",
+      "definition": "Systems defined at separate values, such as integers."
+    },
+    {
+      "term": "Continuous Systems",
+      "definition": "Systems defined over a continuous range."
+    }
+  ],
+  "formulas": [],
+  "diagrams": [],
+  "exam_points": [
+    "Understanding the distinction between discrete and continuous systems is crucial for applying fuzzy logic correctly.",
+    "Recognize that fuzzy logic behaves differently depending on whether it is applied to discrete or continuous systems."
+  ],
+  "flashcards": [
+    {
+      "front": "What are discrete systems?",
+      "back": "Systems defined at separate values (e.g., integers)."
+    },
+    {
+      "front": "What are continuous systems?",
+      "back": "Systems defined over a continuous range."
+    },
+    {
+      "front": "How does fuzzy logic differ in discrete vs. continuous systems?",
+      "back": "Fuzzy logic can be applied to both types, but its behavior varies based on the system type."
+    }
+  ],
+  "mcq_candidates": [
+    {
+      "question": "Which of the following best describes discrete systems?",
+      "answer": "Systems defined at separate values (e.g., integers)."
+    },
+    {
+      "question": "What is a characteristic of continuous systems?",
+      "answer": "They are defined over a continuous range."
+    },
+    {
+      "question": "How does fuzzy logic behave when applied to discrete and continuous systems?",
+      "answer": "It behaves differently based on the system type."
+    }
+  ],
+  "keywords": [
+    "Discrete Systems",
+    "Continuous Systems",
+    "Fuzzy Logic",
+    "Separate Values",
+    "Continuous Range",
+    "Integer Values"
+  ],
+  "raw_text": "Discrete vs. Continuous Systems\n\n• - Discrete Systems: Defined at separate values (e.g., integers).\n• - Continuous Systems: Defined over a continuous range.\n• - Fuzzy logic can be applied to both types, but behaves differently based on the system.",
+  "embedding_text": "This slide explains the difference between discrete and continuous systems, emphasizing that discrete systems are defined at specific, separate values like integers, while continuous systems are defined over a continuous range. It also notes that fuzzy logic can be applied to both types but behaves differently depending on the system type, highlighting the importance of understanding these distinctions in systems theory and fuzzy logic applications.",
+  "page": 9,
+  "image": "output\\lecture8_20260619_221759\\pages\\page_9.png"
+}

@@ -1,0 +1,82 @@
+{
+  "title": "Why Do We Need Fuzzy Logic?",
+  "topic": "Introduction to Fuzzy Logic",
+  "page_type": "explanation",
+  "summary": "The slide explains the necessity of fuzzy logic in handling real-world problems that involve uncertainty and imprecision. It contrasts traditional Boolean logic with fuzzy logic, illustrating how fuzzy logic can manage vague or imprecise information with degrees of truth, unlike the binary yes/no approach of Boolean logic.",
+  "key_concepts": [
+    "Fuzzy Logic",
+    "Uncertainty and Imprecision",
+    "Boolean Logic",
+    "Human-like Reasoning",
+    "Vague Information",
+    "Degrees of Truth"
+  ],
+  "definitions": [
+    {
+      "term": "Fuzzy Logic",
+      "definition": "A form of many-valued logic in which the truth values of variables may be any real number between 0 and 1. It models human-like reasoning and handles vague or imprecise information."
+    },
+    {
+      "term": "Boolean Logic",
+      "definition": "A system of logical thought based on binary values (true/false, yes/no, 1/0)."
+    },
+    {
+      "term": "Uncertainty and Imprecision",
+      "definition": "Real-world problems often involve situations where information is not clear-cut or exact."
+    }
+  ],
+  "formulas": [],
+  "diagrams": [
+    {
+      "type": "Comparison Diagram",
+      "description": "The diagram compares Boolean Logic, which provides binary answers (Yes/No), with Fuzzy Logic, which provides degrees of truth (e.g., Very much/0.9, Little/0.25, Very less/0.1) for the question 'Is it hot water?'"
+    }
+  ],
+  "exam_points": [
+    "Understand why fuzzy logic is necessary for handling uncertainty and imprecision in real-world problems.",
+    "Differentiate between Boolean Logic and Fuzzy Logic.",
+    "Explain how fuzzy logic models human-like reasoning with degrees of truth."
+  ],
+  "flashcards": [
+    {
+      "front": "What is Fuzzy Logic?",
+      "back": "A type of logic that allows for degrees of truth between 0 and 1, handling vague or imprecise information."
+    },
+    {
+      "front": "What is Boolean Logic?",
+      "back": "A binary logic system with only true (1) or false (0) values."
+    },
+    {
+      "front": "How does Fuzzy Logic differ from Boolean Logic?",
+      "back": "Fuzzy Logic uses degrees of truth, while Boolean Logic uses only binary values."
+    }
+  ],
+  "mcq_candidates": [
+    {
+      "question": "Which logic type can handle vague information with degrees of truth?",
+      "answer": "Fuzzy Logic"
+    },
+    {
+      "question": "What are the possible truth values in Boolean Logic?",
+      "answer": "Yes/No or 1/0"
+    },
+    {
+      "question": "What is one reason fuzzy logic is needed?",
+      "answer": "To handle uncertainty and imprecision in real-world problems"
+    }
+  ],
+  "keywords": [
+    "Fuzzy Logic",
+    "Boolean Logic",
+    "Uncertainty",
+    "Imprecision",
+    "Human-like Reasoning",
+    "Vague Information",
+    "Degrees of Truth",
+    "Real-world Problems"
+  ],
+  "raw_text": "-Real-world problems often involve uncertainty and imprecision. (عدم اليقين و عدم الدقة)\n-Fuzzy logic models human-like reasoning and handles vague or imprecise information (معلومات غامضة أو غير دقيقة)\n\nWhy Do We Need Fuzzy Logic?\n\nIs it hot water?\n\nBoolean Logic\n-Yes/1\n-No/0\n\nFuzzy Logic\n-Very much/0.9\n-Little/0.25\n-Very less/0.1",
+  "embedding_text": "The slide titled 'Why Do We Need Fuzzy Logic?' discusses the importance of fuzzy logic in addressing real-world problems that involve uncertainty and imprecision. It contrasts Boolean logic, which operates with binary yes/no or true/false values, with fuzzy logic, which allows for degrees of truth between 0 and 1. This enables fuzzy logic to handle vague or imprecise information, modeling human-like reasoning. The slide includes a comparison diagram showing how Boolean logic answers the question 'Is it hot water?' with Yes or No, while fuzzy logic provides nuanced responses like Very much, Little, or Very less, with corresponding degrees of truth.",
+  "page": 3,
+  "image": "output\\lecture8_20260619_221759\\pages\\page_3.png"
+}

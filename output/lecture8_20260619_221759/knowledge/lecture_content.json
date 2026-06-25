@@ -1,0 +1,66 @@
+{
+  "document_name": "lecture8",
+  "total_pages": 10,
+  "pages": [
+    {
+      "page": 1,
+      "title": "Introduction to Fuzzy Logic",
+      "topic": "Fuzzy Logic",
+      "raw_text": "Introduction to Fuzzy Logic"
+    },
+    {
+      "page": 2,
+      "title": "What is Fuzzy Logic?",
+      "topic": "Fuzzy Logic",
+      "raw_text": "What is Fuzzy Logic?\n\n- A form of logic that deals with reasoning that is approximate rather than fixed and exact.\n- Unlike classical binary logic (true/false), fuzzy logic allows intermediate values.\n\n- نوع من المنطق يتعامل مع الاستدلال التقريبي بدلاً من الاستدلال الثابت والدقيق.\n- على عكس المنطق الثنائي التقليدي (صواب/خطأ)، يسمح المنطق الضبابي بقيم وسيطة."
+    },
+    {
+      "page": 3,
+      "title": "Why Do We Need Fuzzy Logic?",
+      "topic": "Introduction to Fuzzy Logic",
+      "raw_text": "-Real-world problems often involve uncertainty and imprecision. (عدم اليقين و عدم الدقة)\n-Fuzzy logic models human-like reasoning and handles vague or imprecise information (معلومات غامضة أو غير دقيقة)\n\nWhy Do We Need Fuzzy Logic?\n\nIs it hot water?\n\nBoolean Logic\n-Yes/1\n-No/0\n\nFuzzy Logic\n-Very much/0.9\n-Little/0.25\n-Very less/0.1"
+    },
+    {
+      "page": 4,
+      "title": "Fuzzy Logic vs. Crisp Logic",
+      "topic": "Comparison of Fuzzy Logic and Crisp (Boolean) Logic",
+      "raw_text": "Fuzzy Logic vs. Crisp Logic\n\n- Crisp Logic: Binary decisions (0 or 1).\n- Fuzzy Logic: Degree of truth (e.g., 0.7, 0.3).\n- Fuzzy allows more flexibility and smooth transitions between values."
+    },
+    {
+      "page": 5,
+      "title": "Fuzzy Logic vs. Probability",
+      "topic": "Comparison of Fuzzy Logic and Probability Theory",
+      "raw_text": "- Probability: Describes likelihood of events.\n- Fuzzy Logic: Describes degree of truth or membership.\n- Fuzzy is not about chance, but about gradual belonging.\n\nImperfection\n├── Uncertainty\n│   ├── Probability Theory\n│   ├── Possibility Theory\n│   └── Dempster-Shafer\n└── Vagueness\n    ├── Fuzzy Set Theory\n    └── Fuzzy Logic"
+    },
+    {
+      "page": 6,
+      "title": "Fuzzy Logic vs. Probability",
+      "topic": "Comparison of Fuzzy Logic and Probability Theory",
+      "raw_text": "Fuzzy Logic vs. Probability\n\n• - For example, saying \"It will rain tomorrow with 70% probability\" (probability) is different from saying \"The weather is 70% humid\" (fuzziness).\n\nConcept\t\t\tProbability\t\t\tFuzzy Logic\nFocus\t\t\t\tChance of occurrence\t\tDegree of truth\nInterpretation\t\tStatistical\t\t\t\tLinguistic\nApplication\t\tRisk analysis\t\t\tApproximate reasoning"
+    },
+    {
+      "page": 7,
+      "title": "Applications of Fuzzy Logic",
+      "topic": "Applications of Fuzzy Logic in Technology",
+      "raw_text": "Applications of Fuzzy Logic\n\n- Smart appliances (e.g., washing machines, air conditioners).\n- Automotive systems (e.g., ABS braking).\n- Control systems, robotics, decision-making tools."
+    },
+    {
+      "page": 8,
+      "title": "Fuzzy Sets",
+      "topic": "Fuzzy Logic and Membership Functions",
+      "raw_text": "- A fuzzy set assigns a value (0 to 1) to show how much an element belongs.\n- Membership function defines this degree (e.g., triangular, trapezoidal, Gaussian)."
+    },
+    {
+      "page": 9,
+      "title": "Discrete vs. Continuous Systems",
+      "topic": "Systems Theory and Fuzzy Logic",
+      "raw_text": "Discrete vs. Continuous Systems\n\n• - Discrete Systems: Defined at separate values (e.g., integers).\n• - Continuous Systems: Defined over a continuous range.\n• - Fuzzy logic can be applied to both types, but behaves differently based on the system."
+    },
+    {
+      "page": 10,
+      "title": "Membership Functions",
+      "topic": "Fuzzy Logic",
+      "raw_text": "Membership Functions\n\n• A fuzzy set assigns a value (0 to 1) to show how much an element belongs.\n• Membership function defines this degree (e.g., triangular, trapezoidal, Gaussian)."
+    }
+  ]
+}

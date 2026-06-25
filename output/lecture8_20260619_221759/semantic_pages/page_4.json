@@ -1,0 +1,81 @@
+{
+  "title": "Fuzzy Logic vs. Crisp Logic",
+  "topic": "Comparison of Fuzzy Logic and Crisp (Boolean) Logic",
+  "page_type": "comparison",
+  "summary": "The slide compares Crisp Logic, which uses binary decisions (0 or 1), with Fuzzy Logic, which incorporates degrees of truth (e.g., 0.7, 0.3). It highlights that Fuzzy Logic allows for more flexibility and smoother transitions between values, illustrated with graphical representations.",
+  "key_concepts": [
+    "Crisp Logic",
+    "Fuzzy Logic",
+    "Binary Decisions",
+    "Degree of Truth",
+    "Flexibility in Logic",
+    "Smooth Transitions"
+  ],
+  "definitions": [
+    {
+      "term": "Crisp Logic",
+      "definition": "A type of logic that uses binary decisions, either 0 or 1, representing false or true."
+    },
+    {
+      "term": "Fuzzy Logic",
+      "definition": "A type of logic that allows for degrees of truth, represented by values between 0 and 1, enabling more flexibility and gradual transitions."
+    }
+  ],
+  "formulas": [],
+  "diagrams": [
+    {
+      "type": "Graph",
+      "description": "A graph showing the transition of values in Fuzzy Logic, which gradually increases from 0 to 1."
+    },
+    {
+      "type": "Graph",
+      "description": "A graph showing the transition of values in Boolean (Crisp) Logic, which abruptly jumps from 0 to 1."
+    }
+  ],
+  "exam_points": [
+    "Understanding the fundamental difference between binary and degree-based logic systems.",
+    "Recognizing the graphical representation of Fuzzy Logic and Crisp Logic.",
+    "Appreciating the flexibility and smooth transitions provided by Fuzzy Logic."
+  ],
+  "flashcards": [
+    {
+      "front": "What is Crisp Logic?",
+      "back": "A logic system that uses binary decisions, either 0 or 1."
+    },
+    {
+      "front": "What is Fuzzy Logic?",
+      "back": "A logic system that uses degrees of truth, represented by values between 0 and 1."
+    },
+    {
+      "front": "How does Fuzzy Logic differ from Crisp Logic?",
+      "back": "Fuzzy Logic allows for gradual transitions and degrees of truth, unlike Crisp Logic which uses abrupt binary decisions."
+    }
+  ],
+  "mcq_candidates": [
+    {
+      "question": "Which logic system uses binary decisions?",
+      "answer": "Crisp Logic"
+    },
+    {
+      "question": "What type of values does Fuzzy Logic use?",
+      "answer": "Degrees of truth between 0 and 1"
+    },
+    {
+      "question": "Which logic system allows for smoother transitions between values?",
+      "answer": "Fuzzy Logic"
+    }
+  ],
+  "keywords": [
+    "Fuzzy Logic",
+    "Crisp Logic",
+    "Binary Decisions",
+    "Degree of Truth",
+    "Flexibility",
+    "Smooth Transitions",
+    "Boolean Logic"
+  ],
+  "raw_text": "Fuzzy Logic vs. Crisp Logic\n\n- Crisp Logic: Binary decisions (0 or 1).\n- Fuzzy Logic: Degree of truth (e.g., 0.7, 0.3).\n- Fuzzy allows more flexibility and smooth transitions between values.",
+  "embedding_text": "The slide provides a comparison between Fuzzy Logic and Crisp Logic. Crisp Logic operates using binary decisions, strictly 0 or 1, which are absolute values. In contrast, Fuzzy Logic incorporates degrees of truth, allowing values such as 0.7 or 0.3, which represent partial truths. This distinction is visually represented by graphs showing a gradual increase in Fuzzy Logic versus an abrupt transition in Crisp Logic. The slide emphasizes that Fuzzy Logic offers greater flexibility and smoother transitions between values, making it suitable for more complex and nuanced decision-making processes.",
+  "page": 4,
+  "image": "output\\lecture8_20260619_221759\\pages\\page_4.png"
+}

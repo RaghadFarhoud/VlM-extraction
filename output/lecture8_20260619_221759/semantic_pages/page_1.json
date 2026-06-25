@@ -1,0 +1,30 @@
+{
+  "title": "Introduction to Fuzzy Logic",
+  "topic": "Fuzzy Logic",
+  "page_type": "title",
+  "summary": "The slide appears to serve as a title slide for an introductory lecture on Fuzzy Logic, a form of many-valued logic where the truth values range between completely true and completely false, unlike classical binary logic.",
+  "key_concepts": [
+    "Fuzzy Logic",
+    "Many-valued logic",
+    "Truth values",
+    "Binary logic"
+  ],
+  "definitions": [],
+  "formulas": [],
+  "diagrams": [],
+  "exam_points": [],
+  "flashcards": [],
+  "mcq_candidates": [],
+  "keywords": [
+    "Fuzzy Logic",
+    "Introduction",
+    "Logic",
+    "Many-valued",
+    "Truth values",
+    "Binary logic"
+  ],
+  "raw_text": "Introduction to Fuzzy Logic",
+  "embedding_text": "This slide introduces the topic of Fuzzy Logic, which is a branch of logic that deals with reasoning that is approximate rather than fixed and exact. It contrasts with classical binary logic by allowing degrees of truth between 0 and 1, making it suitable for modeling uncertainty and vagueness in real-world systems. The slide sets the stage for exploring how fuzzy logic can be applied in various fields such as control systems, artificial intelligence, and decision-making processes.",
+  "page": 1,
+  "image": "output\\lecture8_20260619_221759\\pages\\page_1.png"
+}

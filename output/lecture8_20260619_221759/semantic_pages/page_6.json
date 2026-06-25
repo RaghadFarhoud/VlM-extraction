@@ -1,0 +1,116 @@
+{
+  "title": "Fuzzy Logic vs. Probability",
+  "topic": "Comparison of Fuzzy Logic and Probability Theory",
+  "page_type": "comparison",
+  "summary": "The slide compares fuzzy logic and probability by highlighting their differences in focus, interpretation, and application. It uses a weather-related example to illustrate the distinction between probabilistic statements and fuzzy logic statements.",
+  "key_concepts": [
+    "Fuzzy Logic",
+    "Probability",
+    "Degree of Truth",
+    "Chance of Occurrence",
+    "Statistical Interpretation",
+    "Linguistic Interpretation",
+    "Approximate Reasoning",
+    "Risk Analysis"
+  ],
+  "definitions": [
+    {
+      "term": "Probability",
+      "definition": "A measure of the chance of occurrence of an event, often expressed as a percentage."
+    },
+    {
+      "term": "Fuzzy Logic",
+      "definition": "A form of many-valued logic in which the truth values of variables may be any real number between 0 and 1, representing degrees of truth."
+    },
+    {
+      "term": "Degree of Truth",
+      "definition": "The extent to which a proposition is considered true in fuzzy logic."
+    },
+    {
+      "term": "Chance of Occurrence",
+      "definition": "The likelihood that an event will happen, typically quantified in probability theory."
+    }
+  ],
+  "formulas": [],
+  "diagrams": [
+    {
+      "type": "table",
+      "description": "A comparison table contrasting Probability and Fuzzy Logic across focus, interpretation, and application."
+    }
+  ],
+  "exam_points": [
+    "Understanding the distinction between probabilistic statements and fuzzy logic statements",
+    "Recognizing the focus of probability (chance of occurrence) versus fuzzy logic (degree of truth)",
+    "Identifying the applications of probability (risk analysis) and fuzzy logic (approximate reasoning)",
+    "Differentiating between statistical and linguistic interpretations"
+  ],
+  "flashcards": [
+    {
+      "front": "What is the focus of Probability?",
+      "back": "Chance of occurrence"
+    },
+    {
+      "front": "What is the focus of Fuzzy Logic?",
+      "back": "Degree of truth"
+    },
+    {
+      "front": "How is Probability interpreted?",
+      "back": "Statistically"
+    },
+    {
+      "front": "How is Fuzzy Logic interpreted?",
+      "back": "Linguistically"
+    },
+    {
+      "front": "What is an application of Probability?",
+      "back": "Risk analysis"
+    },
+    {
+      "front": "What is an application of Fuzzy Logic?",
+      "back": "Approximate reasoning"
+    }
+  ],
+  "mcq_candidates": [
+    {
+      "question": "Which of the following best describes the focus of Probability?",
+      "answer": "Chance of occurrence"
+    },
+    {
+      "question": "Which concept deals with the degree of truth?",
+      "answer": "Fuzzy Logic"
+    },
+    {
+      "question": "What type of interpretation is used in Probability?",
+      "answer": "Statistical"
+    },
+    {
+      "question": "Which application is associated with Fuzzy Logic?",
+      "answer": "Approximate reasoning"
+    },
+    {
+      "question": "Saying 'It will rain tomorrow with 70% probability' is an example of which concept?",
+      "answer": "Probability"
+    },
+    {
+      "question": "Saying 'The weather is 70% humid' is an example of which concept?",
+      "answer": "Fuzzy Logic"
+    }
+  ],
+  "keywords": [
+    "Fuzzy Logic",
+    "Probability",
+    "Degree of Truth",
+    "Chance of Occurrence",
+    "Statistical Interpretation",
+    "Linguistic Interpretation",
+    "Approximate Reasoning",
+    "Risk Analysis",
+    "Weather Forecast",
+    "Humidity",
+    "Truth Value"
+  ],
+  "raw_text": "Fuzzy Logic vs. Probability\n\n• - For example, saying \"It will rain tomorrow with 70% probability\" (probability) is different from saying \"The weather is 70% humid\" (fuzziness).\n\nConcept\t\t\tProbability\t\t\tFuzzy Logic\nFocus\t\t\t\tChance of occurrence\t\tDegree of truth\nInterpretation\t\tStatistical\t\t\t\tLinguistic\nApplication\t\tRisk analysis\t\t\tApproximate reasoning",
+  "embedding_text": "The slide provides a comparison between fuzzy logic and probability. It highlights that probability focuses on the chance of occurrence of events, such as saying 'It will rain tomorrow with 70% probability,' while fuzzy logic deals with degrees of truth, like 'The weather is 70% humid.' Probability uses a statistical interpretation and is applied in risk analysis, whereas fuzzy logic uses a linguistic interpretation and is applied in approximate reasoning. The slide emphasizes the distinction between these two concepts through a clear table and an illustrative example.",
+  "page": 6,
+  "image": "output\\lecture8_20260619_221759\\pages\\page_6.png"
+}
